@@ -1,0 +1,39 @@
+[data-narrative] { min-height: 100vh; }
+[data-narrative][data-animated] { height: 300vh; }
+[data-narrative][data-complete] { height: 100vh; }
+[data-narrative] h2 span { display: inline-block; }
+[data-benefits-track] { height: 625vh; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-before-entrance] .animate-fade-up { animation: none; opacity: 0; }
+}
+
+/* The six overlapping lines fold into the store link when their baseline enters view. */
+[data-take-control-stage]:not([data-take-control-stage="initial"]) .grid { grid-template-rows: 0fr; }
+[data-take-control-stage]:not([data-take-control-stage="initial"]) p {
+  transform: translateY(var(--fold-distance)) !important;
+}
+[data-take-control-stage]:not([data-take-control-stage="initial"]) a { margin-top: 0 !important; }
+[data-take-control-stage]:is([data-take-control-stage="colored"],[data-take-control-stage="active"]) p { opacity: 0; }
+[data-take-control-stage]:is([data-take-control-stage="colored"],[data-take-control-stage="active"]) a {
+  padding: .32em .3em .2em;
+  gap: clamp(1rem, 2.25vw, 2rem);
+  border-radius: .2em;
+  color: white;
+  background: var(--color-light-cool-grey-900);
+}
+[data-take-control-stage]:is([data-take-control-stage="colored"],[data-take-control-stage="active"]) a > div {
+  width: clamp(1.5rem, 8vw, 8rem);
+  opacity: 1;
+}
+[data-take-control-stage="active"] a:is(:hover,:focus-visible) {
+  background: var(--color-light-green-300);
+  box-shadow: 0 4px 250px rgb(155 255 152 / .81);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-narrative] { height: auto !important; }
+  [data-narrative] .sticky { position: static; min-height: 100svh; height: auto; }
+  [data-slide-from] { transform: none !important; opacity: 1 !important; }
+  main .scroll-parallax-y { animation: none !important; transform: none !important; }
+  main .animate-fade-up { animation-delay: 0s !important; }
+}

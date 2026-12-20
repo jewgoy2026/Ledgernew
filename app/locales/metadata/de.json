@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Ledger-Versicherung: 100 % deiner Wallet gegen Betrug & Scam geschützt | Ledger",
+    "heading": "Aktiviere die Ledger-Versicherung und erhalte 100 % des Wallet-Werts zurück",
+    "description": "Aktiviere die Ledger-Versicherung in Minuten: Schütze deine Wallet gegen Betrug und Scam mit 100 % Erstattung. Per USB-C verbinden, Wörter bestätigen, aktivieren."
+  },
+  "company": {
+    "title": "Über Ledger: Innovatoren für Hardware-Wallets | Ledger",
+    "heading": "Branchenführend von uns erschaffen",
+    "description": "Wir sind eine Gruppe talentierter, gleichgesinnter Menschen mit dem gemeinsamen Ziel, Kryptowährungen für alle zugänglich und sicher zu machen."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "Was ist eine Hardware-Wallet? Eine einfache Anleitung, wie du dein Krypto sicher hältst | Ledger",
+    "heading": "Was ist eine Hardware-Wallet?",
+    "description": "Neugierig auf Hardware-Wallets? Erfahre, wie sie funktionieren, warum sie sicherer sind als Börsen und wie Ledger die Sicherheit von Kryptowährungen auch für Anfänger einfach macht."
+  },
+  "why-ledger-is-secure": {
+    "title": "Warum Ledger sicher ist: Sicherheit der Hardware-Wallet | Ledger",
+    "heading": "Behalte die Kontrolle über deine Daten wie ein Boss mit Ledger",
+    "description": "Ledger ist das sicherste Krypto-Ökosystem keine Erfassung personenbezogener Daten, Seed-Generierung und Offline-Speicherung, komplette Krypto-Selbstverwahrung"
+  },
+  "press-and-media": {
+    "title": "Presse & Medien, Markenhandbuch & Ledger Akademie | Ledger",
+    "heading": "Presse & Medien",
+    "description": "Entdecke die Ledger Presse- & Medienquellen, greife auf unser Markenhandbach zu und erkunde die Bildungsprogramme der Ledger Akademie."
+  },
+  "security": {
+    "title": "Ledger Sicherheit: So schützen wir deine Krypto-Schlüssel | Ledger",
+    "heading": "Sicherheitsportal",
+    "description": "Ledger ist das sicherste Krypto-Ökosystem keine Erfassung personenbezogener Daten, Seed-Generierung und Offline-Speicherung, komplette Krypto-Selbstverwahrung"
+  },
+  "accessibility": {
+    "title": "Barrierefreiheitserklärung | Ledger",
+    "heading": "Barrierefreiheitserklärung",
+    "description": "Erfahre mehr über Ledgers Engagement für Web-Barrierefreiheit, WCAG-Konformität und kontinuierliche Verbesserungen, damit ledger.com für alle nutzbar ist."
+  },
+  "terms-of-use": {
+    "title": "Nutzungsbedingungen | Ledger",
+    "heading": "Nutzungsbedingungen",
+    "description": "Erfahre, wie Ledger deine Daten verarbeitet, welche gesetzlichen Anforderungen gelten und alle Details zur Nutzung von Ledger.io."
+  },
+  "faqs": {
+    "title": "Ledger FAQs: Häufige Fragen und Antworten | Ledger",
+    "heading": "FAQs",
+    "description": "Suche, finde und beantworte grundsätzliche Fragen über Ledger Hardware-Wallets und ihren Kauf."
+  },
+  "affiliate": {
+    "title": "Verdiene bis zu 15 % als Ledger-Partner | Jetzt beitreten | Ledger",
+    "heading": "Nimm an unserem Krypto-Partner-Programm teil",
+    "description": "Tritt dem Ledger Affiliate-Programm bei und verdiene bis zu 15 % Provision für erfolgreiche Empfehlungen. Bewerbe Ledger, Bitcoin und Krypto-Sicherheit für dein Publikum und werde belohnt. Regelmäßige Auszahlungen, 30-tägiges Cookie-Fenster und ein engagiertes Support-Team."
+  }
+}

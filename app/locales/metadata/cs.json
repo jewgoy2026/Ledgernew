@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Pojištění Ledger: 100 % peněženky kryto proti podvodu a scamu | Ledger",
+    "heading": "Aktivujte pojištění Ledger a obdržíte 100 % hodnoty peněženky při podvodu nebo scamu",
+    "description": "Aktivujte pojištění Ledger během minut: chraňte peněženku proti podvodu a scamu se 100% náhradou hodnoty. Připojte přes USB-C, potvrďte slova a aktivujte."
+  },
+  "company": {
+    "title": "O společnosti Ledger: Inovátoři v oblasti hardwarových peněženek  | Ledger",
+    "heading": "Lídr oboru, který jsme sami vytvořili",
+    "description": "Jsme skupina talentovaných zapálených jedinců s cílem přinést všem přístupnost k bezpečnému kryptu."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "Co je hardwarová peněženka? Jednoduchý průvodce pro bezpečené držení vašeho krypta | Ledger",
+    "heading": "Co je hardwarová peněženka?",
+    "description": "Zajímá vás, co je to hardwarová peněženka? Zjistěte, jak funguje, proč je bezpečnější než burzy a jak Ledger zjednodušuje zabezpečení kryptoměn – i pro začátečníky."
+  },
+  "why-ledger-is-secure": {
+    "title": "Proč je Ledger bezpečný: Zabezpečení hardwarové peněženky | Ledger",
+    "heading": "Mějte svá data plně pod kontrolou s Ledger",
+    "description": "Ledger je nejbezpečnější krypto ekosystém – žádná osobní data, seed se generuje a ukládá mimo internet, úplná správa aktiv"
+  },
+  "press-and-media": {
+    "title": "Press a Média, Manuál značky a Ledger Academy | Ledger",
+    "heading": "Tisk a média",
+    "description": "Prozkoumejte dokumenty Ledger Tisk a Média, získejte přístup k našemu návodu a prozkoumejte vzdělávací programy Ledger Academy."
+  },
+  "security": {
+    "title": "Ledger zabezpečení: Jak chráníme vaše krypto klíče | Ledger",
+    "heading": "Portál zabezpečení",
+    "description": "Ledger je nejbezpečnější krypto ekosystém – žádná osobní data, seed se generuje a ukládá mimo internet, úplná správa aktiv"
+  },
+  "accessibility": {
+    "title": "Prohlášení o přístupnosti | Ledger",
+    "heading": "Prohlášení o přístupnosti",
+    "description": "Zjistěte více o závazku společnosti Ledger k webové přístupnosti, splnění standardů WCAG a neustálém vylepšování přístupnosti stránky ledger.com pro všechny."
+  },
+  "terms-of-use": {
+    "title": "Podmínky používání | Ledger",
+    "heading": "Podmínky používání",
+    "description": "Zjistěte, jak Ledger zpracovává vaše údaje, naše právní požadavky a veškeré podrobnosti týkající se používání Ledger.io."
+  },
+  "faqs": {
+    "title": "Nejčastější dotazy Ledger: Často kladené otázky a odpovědi | Ledger",
+    "heading": "Časté dotazy",
+    "description": "Hledejte, najděte a získejte odpovědi na základní dotazy o hardwarových peněženkách Ledger a jejich nákupu."
+  },
+  "affiliate": {
+    "title": "Získejte až 15 % jako Partner Ledger | Přidat se ihned | Ledger",
+    "heading": "Připojte se k našemu partnerskému programu pro krypto",
+    "description": "Přidejte se do partnerského programu Ledger a získejte až 15 % provizi za úspěšně doporučené zákazníky. Doporučujte Ledger, Bitcoin a bezpečné užívání kryptoměn své komunitě a získejte odměnu. Pravidelné výplaty, 30denní platnost cookies a tým podpory vždy k dispozici."
+  }
+}

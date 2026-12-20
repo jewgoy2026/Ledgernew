@@ -1,0 +1,478 @@
+/* ================================================================
+   🌻 connection-guide.css — clone fiel do funil da Ledger.
+
+   A identidade da Ledger, e não a da Trezor:
+     • Display (h1–h4) em HMAlphaMono, tudo em UPPERCASE, peso 500
+     • Corpo/texto em Inter
+     • Tema CLARO: canvas branco/neutro, tinta quase preta, bordas
+       suaves — nada de painel escuro
+     • Acento laranja #ff5300 no lugar do verde da Trezor
+     • Cantos retos / chanfro (clip-path) como nos cards do site
+   ================================================================ */
+.guide-screen {
+  --guide-canvas: #fff;
+  --guide-panel: #fafafa;
+  --guide-raised: #fff;
+  --guide-border: #e5e5e5;
+  --guide-border-strong: #c3c3c3;
+  --guide-ink: #0a0a0a;
+  --guide-muted: #6a6a6a;
+  --guide-accent: #ff5300;
+  --guide-accent-hover: #e04900;
+  --guide-accent-soft: #fff1ea;
+  --guide-on-accent: #fff;
+  --guide-purple: #d4a0ff;
+  --guide-green: #6ec85c;
+  --guide-error: #f04f52;
+  --guide-shadow: 0 14px 40px #0a0a0a14;
+}
+.guide-screen, .guide-screen body {
+  min-height: 100%; background: var(--guide-canvas); color: var(--guide-ink);
+  color-scheme: light;
+  font-family: Inter, "Helvetica Neue", arial, sans-serif;
+}
+.guide-screen .device-guide h1,
+.guide-screen .device-guide h2,
+.guide-screen .device-guide h3,
+.guide-screen .device-guide h4 {
+  font-family: HMAlphaMono, "Open sans", arial, sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: -.01em;
+}
+
+/* ---- Topo ---------------------------------------------------- */
+.guide-bar {
+  position: relative; z-index: 3; width: min(100% - 32px, 1120px); margin: 0 auto;
+  min-height: 72px; display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; border-bottom: 1px solid var(--guide-border);
+}
+.guide-bar > a { display: inline-flex; align-items: center; gap: 12px; color: var(--guide-ink); font-size: 1.07rem; font-weight: 600; }
+.guide-wordmark { display: block; width: 112px; height: 29px; }
+.guide-bar a:hover, .guide-bar summary:hover { color: var(--guide-accent); }
+.guide-bar :focus-visible { outline: 2px solid var(--guide-accent); outline-offset: 4px; }
+.guide-languages { position: relative; font-size: .94rem; }
+.guide-languages summary { display: flex; align-items: center; gap: 9px; cursor: pointer; list-style: none; padding: 8px 12px; border-radius: 72px; }
+.guide-languages summary::-webkit-details-marker { display: none; }
+.guide-languages summary::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+.guide-languages[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.guide-languages nav { position: absolute; right: 0; top: calc(100% + 4px); width: 180px; padding: 8px; border: 1px solid var(--guide-border); border-radius: 14px; background: var(--guide-raised); box-shadow: var(--guide-shadow); }
+.guide-languages a { display: block; padding: 6px 10px; border-radius: 8px; color: var(--guide-muted); }
+.guide-languages a:is(:hover, [aria-current]) { background: var(--guide-accent-soft); color: var(--guide-ink); }
+
+/* ---- Estrutura ----------------------------------------------- */
+.device-guide {
+  width: min(100% - 32px, 1120px);
+  margin: clamp(20px, 4vw, 60px) auto clamp(60px, 8vw, 108px);
+  color: var(--guide-ink);
+}
+.device-guide h1, .device-guide h2 { color: var(--guide-ink); text-wrap: balance; overflow-wrap: anywhere; }
+.device-guide h1 { margin: 0 0 24px; font-size: clamp(2.35rem, 5vw, 4.2rem); line-height: 1.04; }
+.guide-steps { display: flex; flex-wrap: wrap; gap: 10px 26px; margin: 0 0 32px; padding: 0; list-style: none; font-family: Inter, arial, sans-serif; text-transform: none; letter-spacing: 0; }
+.guide-steps li { display: inline-flex; align-items: center; gap: 8px; color: var(--guide-muted); font-size: .94rem; font-weight: 500; }
+.guide-steps a { color: inherit; text-decoration: none; }
+.guide-steps a:hover { color: var(--guide-ink); }
+.guide-steps [aria-current] { font-weight: 700; color: var(--guide-ink); }
+.step-number { display: grid; place-items: center; width: 25px; height: 25px; border: 1px solid var(--guide-border-strong); border-radius: 50%; font-size: .8rem; }
+[aria-current] > .step-number { background: var(--guide-accent); border-color: var(--guide-accent); color: var(--guide-on-accent); }
+.guide-screen :is(a, summary):hover { text-decoration: none; }
+.device-guide a:focus-visible { outline: 3px solid var(--guide-accent); outline-offset: 4px; }
+
+/* ---- Painéis ------------------------------------------------- */
+.guide-panel { border: 1px solid var(--guide-border); background: var(--guide-raised); box-shadow: var(--guide-shadow); }
+.guide-split { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
+.guide-copy, .guide-picker { padding: clamp(24px, 5vw, 64px); }
+.guide-copy { align-self: center; }
+.device-guide h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.06; }
+.guide-copy p, .guide-picker > p, .guide-summary p, .guide-pair-head > p {
+  max-width: 46ch; margin: 18px 0 0; color: var(--guide-muted);
+  font-size: clamp(1rem, 1.6vw, 1.15rem); line-height: 1.5;
+}
+.guide-action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 14px 26px; border: 0; background: var(--guide-accent); color: var(--guide-on-accent);
+  font-family: Inter, arial, sans-serif; font-size: 1rem; font-weight: 600; line-height: 1.3;
+  text-decoration: none; cursor: pointer; transition: background .16s ease;
+}
+.guide-action:hover { background: var(--guide-accent-hover); }
+.guide-action:focus-visible { outline: 3px solid var(--guide-ink); outline-offset: 3px; }
+.guide-copy .guide-action, .guide-back { margin-top: 30px; }
+.guide-back { display: inline-block; color: var(--guide-accent); font-weight: 600; }
+.guide-back:hover { color: var(--guide-accent-hover); }
+
+/* ---- Arte --------------------------------------------------- */
+.guide-art {
+  position: relative; display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  min-height: clamp(300px, 32vw, 400px);
+  background:
+    radial-gradient(ellipse at 50% 55%, #ffffff 0, #f4f4f4 46%, var(--guide-panel) 78%);
+}
+.guide-orbit { position: absolute; z-index: -1; width: 72%; aspect-ratio: 1; border: 1px solid #0a0a0a12; border-radius: 50%; box-shadow: 0 0 0 45px #0a0a0a05, 0 0 0 46px #0a0a0a0c, 0 0 0 87px #0a0a0a03; }
+.guide-intro-art img { width: min(62%, 300px); height: auto; transform: rotate(-8deg); filter: drop-shadow(8px 16px 16px #0a0a0a26); }
+
+/* ---- Escolha do modelo -------------------------------------- */
+.guide-picker { background: var(--guide-raised); }
+.guide-models { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 32px; }
+.guide-model {
+  position: relative; display: flex; flex-direction: column; align-items: start; gap: 20px;
+  padding: 20px 14px; border: 1px solid var(--guide-border);
+  background: var(--guide-panel); color: var(--guide-ink);
+  text-decoration: none; transition: border-color .16s ease, background .16s ease, transform .16s ease;
+}
+.guide-model:hover, .guide-model:focus-visible { border-color: var(--guide-accent); background: var(--guide-accent-soft); transform: translateY(-2px); }
+.guide-model img { align-self: center; height: clamp(96px, 11vw, 148px); width: 100%; object-fit: contain; }
+.guide-model-copy { display: grid; gap: 4px; }
+.guide-model-copy strong { color: var(--guide-ink); font-size: 1rem; font-weight: 600; line-height: 1.2; }
+.guide-model-copy small { color: var(--guide-muted); font-size: .8rem; font-weight: 400; line-height: 1.3; }
+.guide-ios { margin-top: 6px; }
+.guide-ios summary { width: fit-content; max-width: 100%; padding-block: 8px; cursor: pointer; color: var(--guide-accent); text-decoration: underline; text-underline-offset: 3px; font-size: .9rem; }
+.guide-ios summary:focus-visible, .guide-motion-toggle:focus-visible { outline: 2px solid var(--guide-accent); outline-offset: 2px; }
+.guide-motion-toggle { position: absolute; right: 14px; bottom: 14px; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--guide-border-strong); color: var(--guide-ink); background: #fff; cursor: pointer; }
+.guide-motion-toggle:hover { background: var(--guide-panel); }
+.guide-motion-toggle[hidden], .guide-play-icon, [data-paused] .guide-pause-icon { display: none; }
+[data-paused] .guide-play-icon { display: inline; }
+.model-arrow { font-size: 1.3rem; line-height: 1; position: absolute; top: 8px; right: 10px; color: var(--guide-muted); }
+
+/* ---- Diagrama do cabo --------------------------------------- */
+.cable-diagram { --port-offset: 0px; --port-height: 0px; position: relative; width: 190px; height: 195px; margin-bottom: 32px; }
+[data-model="nano-s-plus"] .cable-diagram { --port-offset: 6px; }
+[data-model="nano-x"] .cable-diagram, [data-model="stax"] .cable-diagram { --port-offset: -30px; }
+[data-model="flex"] .cable-diagram { --port-offset: -18px; --port-height: 4px; }
+.cable-diagram img { width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; filter: drop-shadow(4px 8px 8px #0a0a0a26); }
+.guide-cable, .guide-ripple { position: absolute; left: calc(50% + var(--port-offset)); top: calc(100% - var(--port-height)); }
+.guide-cable { width: 22px; height: 24px; margin-left: -11px; border-radius: 5px 5px 8px 8px; background: linear-gradient(90deg, #c3c3c3, #f1f1f1 55%, #b4b4b4); }
+.guide-cable::before { position: absolute; content: ""; width: 14px; height: 7px; left: 4px; top: -5px; background: #e5e5e5; border-radius: 3px; }
+.guide-cable i { position: absolute; top: 22px; left: 7px; width: 60px; height: 120px; border-left: 7px solid #c3c3c3; border-bottom: 7px solid #c3c3c3; border-bottom-left-radius: 44px; }
+.guide-ripple { width: 24px; height: 24px; margin: -12px 0 0 -12px; border: 2px solid var(--guide-accent); border-radius: 50%; opacity: 0; }
+.guide-port { position: absolute; bottom: 16px; right: 18px; font-size: .88rem; color: var(--guide-accent); font-weight: 700; }
+
+/* ---- Resumo / etapa de conexão ------------------------------ */
+.guide-summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 16px; padding: 24px clamp(24px, 4vw, 42px); background: var(--guide-panel); border: 1px solid var(--guide-border); }
+.guide-summary strong { font-size: 1.3rem; }
+.guide-summary p { margin-top: 4px; font-size: 1rem; }
+.guide-summary .guide-action { flex: none; max-width: 100%; }
+.guide-preview-stages { display: grid; gap: 16px; margin-top: 24px; padding: 0; list-style: none; }
+.guide-preview-stages li { position: relative; display: flex; align-items: center; gap: 12px; padding: 0 0 12px 42px; border-bottom: 2px solid var(--guide-border); color: var(--guide-muted); line-height: 1.4; min-height: 34px; }
+.guide-preview-stages li[aria-current] { color: var(--guide-ink); font-weight: 600; }
+.guide-preview-stages li.is-complete { color: var(--guide-ink); }
+
+/* ⏳ Spinner de arcos laranja — o "loading" da Ledger, no lugar da
+   barra linear. Fica à esquerda do passo corrente. */
+.guide-preview-stages [aria-current]::before, .guide-preview-stages .is-complete::before {
+  content: ""; position: absolute; left: 0; top: 50%; width: 26px; height: 26px;
+  transform: translateY(-50%); border-radius: 50%;
+}
+.guide-preview-stages [aria-current]::before {
+  border: 2.5px solid #ffd6c2; border-top-color: var(--guide-accent); border-right-color: var(--guide-accent);
+  animation: guide-arc-spin .85s linear infinite;
+}
+.guide-preview-stages .is-complete::before {
+  border: 2.5px solid var(--guide-accent);
+  background: no-repeat center / 13px 13px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff5300' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 13l5 5L20 6'/%3E%3C/svg%3E");
+}
+.guide-preview-why { max-width: 46ch; margin: 20px 0 0; padding: 12px 14px; border-left: 3px solid var(--guide-accent); background: var(--guide-accent-soft); color: var(--guide-muted); font-size: .92rem; line-height: 1.5; }
+
+/* ---- Botão "abrir em nova aba" (só no Bluetooth) ------------- */
+.guide-open-tab {
+  display: inline-flex; align-items: center; gap: 9px; margin-top: 26px;
+  padding: 12px 18px; border: 1px solid var(--guide-border-strong);
+  background: #fff; color: var(--guide-ink); font: inherit; font-weight: 600; cursor: pointer;
+}
+.guide-open-tab:hover { background: var(--guide-accent-soft); border-color: var(--guide-accent); }
+.guide-open-tab:focus-visible { outline: 3px solid var(--guide-accent); outline-offset: 4px; }
+.guide-open-tab[hidden] { display: none; }
+.guide-open-tab span { font-size: .95em; }
+
+/* ---- Pareamento Bluetooth ----------------------------------- */
+.guide-bt-waves { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; }
+.guide-bt-waves i { position: absolute; width: 120px; height: 120px; border: 2px solid var(--guide-accent); border-radius: 50%; opacity: 0; }
+.guide-bt-badge {
+  position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%);
+  display: none; align-items: center; gap: 8px; white-space: nowrap;
+  padding: 7px 14px; border-radius: 999px; background: var(--guide-ink);
+  border: 1px solid var(--guide-ink); color: #fff; font-size: .82rem; font-weight: 600;
+}
+.guide-preview[data-mode="bluetooth"] .guide-cable,
+.guide-preview[data-mode="bluetooth"] .guide-ripple { display: none; }
+.guide-preview[data-mode="bluetooth"] .guide-bt-badge { display: inline-flex; }
+
+/* ---- Página de escolha Bluetooth × USB-C -------------------- */
+.guide-pair { padding: clamp(24px, 5vw, 64px); background: var(--guide-raised); }
+.guide-pair-options { display: grid; gap: 14px; max-width: 620px; margin-top: clamp(24px, 4vw, 40px); }
+.guide-pair-option {
+  position: relative; display: flex; align-items: center; gap: 18px;
+  padding: 20px 22px; border: 1px solid var(--guide-border);
+  background: var(--guide-panel); text-decoration: none; color: var(--guide-ink);
+  transition: border-color .16s ease, background .16s ease, transform .16s ease;
+}
+.guide-pair-option:hover, .guide-pair-option:focus-visible { border-color: var(--guide-accent); background: var(--guide-accent-soft); transform: translateY(-2px); }
+.guide-pair-icon { flex: none; display: grid; place-items: center; width: 52px; height: 52px; background: var(--guide-accent-soft); color: var(--guide-accent); border: 1px solid #ffd6c2; }
+.guide-pair-copy { display: grid; gap: 4px; }
+.guide-pair-copy strong { color: var(--guide-ink); font-size: 1.12rem; font-weight: 600; line-height: 1.25; }
+.guide-pair-copy small { color: var(--guide-muted); font-size: .95rem; line-height: 1.4; }
+.guide-pair .model-arrow { top: 50%; right: 16px; transform: translateY(-50%); }
+.guide-pair .guide-owned-back { margin-top: 26px; }
+
+/* ---- Card "confirmar posse" --------------------------------- */
+.guide-owned { background: var(--guide-raised); }
+.guide-owned-art {
+  position: relative; display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  margin: clamp(8px, 1.4vw, 18px); padding: clamp(20px, 3vw, 40px) 18px;
+  background: radial-gradient(ellipse at 50% 8%, #ffffff, #f1f1f1 62%), var(--guide-panel);
+}
+.guide-owned-photo { width: min(72%, 340px); height: auto; object-fit: contain; filter: drop-shadow(0 16px 16px #0a0a0a2e); }
+.guide-owned-live {
+  position: absolute; left: 18px; top: 16px; display: inline-flex; align-items: center; gap: 8px;
+  margin: 0; padding: 6px 13px 6px 11px; border: 1px solid var(--guide-border); border-radius: 999px;
+  background: #ffffffd9; backdrop-filter: blur(4px); color: var(--guide-ink);
+  font-size: .84rem; font-weight: 600;
+}
+.guide-owned-copy { padding: clamp(24px, 4.4vw, 60px); text-align: center; }
+.guide-owned-copy h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+.guide-owned-copy > p { max-width: 54ch; margin: 14px auto 0; color: var(--guide-muted); font-size: clamp(.98rem, 1.5vw, 1.12rem); line-height: 1.5; }
+.guide-owned-list { display: grid; gap: 22px; max-width: 620px; margin: clamp(28px, 4vw, 42px) auto 0; padding: 0; list-style: none; text-align: start; }
+.guide-owned-list li { display: flex; align-items: flex-start; gap: 16px; }
+.guide-owned-icon { flex: none; display: grid; place-items: center; width: 24px; color: var(--guide-accent); padding-top: 2px; }
+.guide-owned-item { display: grid; gap: 3px; }
+.guide-owned-item strong { color: var(--guide-ink); font-size: 1.06rem; font-weight: 600; line-height: 1.3; }
+.guide-owned-item small { color: var(--guide-muted); font-size: .98rem; line-height: 1.45; }
+.guide-owned-cta {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px;
+  margin-top: clamp(30px, 4.4vw, 46px); padding: 14px 22px;
+  color: var(--guide-on-accent); background: var(--guide-accent);
+  font-weight: 600; font-size: 1.05rem; line-height: 1.3; text-decoration: none;
+  transition: background .16s ease, transform .12s ease;
+}
+.guide-owned-cta:hover { background: var(--guide-accent-hover); }
+.guide-owned-cta:active { transform: scale(.99); }
+.guide-owned-cta:focus-visible { outline: 3px solid var(--guide-ink); outline-offset: 3px; }
+.guide-owned-back { display: inline-block; margin-top: 22px; color: var(--guide-accent); font-weight: 600; }
+.guide-owned-back:hover { color: var(--guide-accent-hover); }
+@media (min-width: 900px) {
+  .guide-owned { display: grid; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); align-items: stretch; }
+  .guide-owned-art { align-self: stretch; }
+  .guide-owned-copy { align-self: center; text-align: start; }
+  .guide-owned-copy > p { margin-inline: 0; }
+}
+
+/* ---- Backup / frases de recuperação ------------------------- */
+.guide-backup-continue:focus-visible, .guide-word-option:focus-visible, .guide-backup-new:focus-visible { outline: 3px solid var(--guide-accent); outline-offset: 3px; }
+.guide-backup { max-width: 780px; margin-inline: auto; padding: clamp(24px, 5vw, 52px); background: var(--guide-raised); }
+.guide-final { margin-top: clamp(24px, 7vw, 88px); }
+.guide-final .guide-backup {
+  max-width: 880px; border-color: var(--guide-border-strong);
+  box-shadow: 0 20px 60px #0a0a0a14;
+}
+.guide-backup-copy { max-width: 700px; }
+.guide-backup-copy h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); }
+.guide-backup-copy p { max-width: 60ch; margin-top: 12px; color: var(--guide-muted); font-size: 1.05rem; line-height: 1.45; }
+.guide-backup-copy h3 { max-width: 60ch; margin-top: 12px; color: var(--guide-muted); font-family: Inter, arial, sans-serif; text-transform: none; letter-spacing: 0; font-size: 1.05rem; line-height: 1.45; font-weight: 400; }
+.guide-backup-note {
+  display: flex; align-items: flex-start; gap: 9px; max-width: 65ch;
+  margin-top: 20px !important; padding: 12px 14px; border: 1px solid #ffd6c2;
+  background: var(--guide-accent-soft); font-size: .84rem !important; color: #a3350a !important;
+}
+.guide-backup-note::before { content: "✓"; flex: none; color: var(--guide-accent); font-weight: 700; }
+.guide-backup-controls { margin-top: 32px; padding-top: 26px; border-top: 1px solid var(--guide-border); }
+.guide-word-options { display: flex; flex-wrap: wrap; gap: 10px; }
+.guide-word-option {
+  min-width: 92px; min-height: 46px; padding: 9px 17px; border: 1px solid var(--guide-border-strong);
+  border-radius: 72px; color: var(--guide-muted); background: #fff;
+  font: inherit; font-weight: 500; cursor: pointer; transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+.guide-word-option:hover { border-color: var(--guide-accent); color: var(--guide-ink); }
+.guide-word-option.is-selected { border-color: var(--guide-ink); color: #fff; background: var(--guide-ink); font-weight: 600; }
+.guide-word-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.guide-word-field {
+  display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 0 14px;
+  border: 1px solid var(--guide-border-strong); border-radius: 72px;
+  color: var(--guide-muted); background: #fff;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.guide-word-field:focus-within { border-color: var(--guide-accent); box-shadow: 0 0 0 3px #ff530024; }
+.guide-word-index { min-width: 23px; color: var(--guide-muted); flex: none; }
+.guide-word-input {
+  flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: none;
+  background: transparent; color: var(--guide-ink); font: inherit;
+  text-transform: lowercase; caret-color: var(--guide-accent);
+  -webkit-text-fill-color: var(--guide-ink);
+}
+.guide-word-input::placeholder { color: #949494; }
+.guide-word-input.is-valid { color: var(--guide-ink); -webkit-text-fill-color: var(--guide-ink); }
+.guide-word-field:has(.guide-word-input.is-valid) { border-color: var(--guide-green); background: #f4fbf2; }
+.guide-word-input.is-invalid { color: var(--guide-error); -webkit-text-fill-color: var(--guide-error); }
+.guide-word-field:has(.guide-word-input.is-invalid) { border-color: var(--guide-error); }
+.guide-word-field[hidden] { display: none; }
+/* 🧽 Apagar por campo: garantia no mobile, onde o teclado virtual nem
+   sempre manda Backspace "limpo". Some no desktop (ponteiro fino). */
+.guide-word-clear {
+  flex: none; min-width: 44px; min-height: 44px; margin-inline-end: -6px; padding: 0 12px;
+  border: 1px solid var(--guide-border-strong); border-radius: 72px; background: var(--guide-panel);
+  color: var(--guide-ink); font: inherit; font-size: .82rem; font-weight: 500; line-height: 1;
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.guide-word-clear:active { background: var(--guide-accent-soft); border-color: var(--guide-accent); }
+.guide-word-clear[hidden] { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .guide-word-clear { display: none; }
+}
+.guide-sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.guide-word-count { margin: 14px 0 18px; color: var(--guide-muted); font-size: 1rem; }
+.guide-word-count strong { color: var(--guide-accent); font-weight: 700; }
+.guide-backup-continue { width: 100%; min-height: 52px; border: 0; background: #f1f1f1; color: #949494; font: inherit; font-weight: 600; cursor: not-allowed; }
+.guide-backup-continue:not(:disabled) { color: var(--guide-on-accent); background: var(--guide-accent); cursor: pointer; }
+.guide-backup-continue:not(:disabled):hover { background: var(--guide-accent-hover); }
+.guide-backup-thanks { display: grid; justify-items: center; gap: 8px; text-align: center; padding: clamp(28px, 6vw, 56px) 16px; }
+.guide-backup-thanks[hidden] { display: none; }
+.guide-backup-thanks h2 { margin: 10px 0 0; font-size: clamp(1.7rem, 3.6vw, 2.3rem); color: var(--guide-ink); }
+.guide-backup-thanks p { max-width: 52ch; margin: 0; color: var(--guide-muted); font-size: 1.02rem; line-height: 1.5; }
+.guide-backup-thanks-btn {
+  width: 100%; max-width: 320px; min-height: 52px; margin-top: 18px;
+  border: 0; color: var(--guide-on-accent); background: var(--guide-accent);
+  font: inherit; font-weight: 600; text-decoration: none;
+  display: flex; align-items: center; justify-content: center;
+}
+.guide-backup-thanks-btn:hover { background: var(--guide-accent-hover); }
+.guide-backup-thanks-btn:focus-visible { outline: 3px solid var(--guide-ink); outline-offset: 3px; }
+.guide-done-ring { stroke-dasharray: 151; stroke-dashoffset: 151; animation: guide-ring .6s ease-out forwards; }
+.guide-done-check { stroke-dasharray: 34; stroke-dashoffset: 34; animation: guide-check .35s .5s ease-out forwards; }
+@keyframes guide-ring { to { stroke-dashoffset: 0; } }
+@keyframes guide-check { to { stroke-dashoffset: 0; } }
+@keyframes guide-pulse { 70% { box-shadow: 0 0 0 7px #ff530000; } 100% { box-shadow: 0 0 0 0 #ff530000; } }
+.guide-backup-new { display: flex; align-items: center; justify-content: center; min-height: 50px; margin-top: 12px; border: 1px solid var(--guide-border-strong); color: var(--guide-ink); font-weight: 600; text-decoration: none; }
+.guide-backup-controls[hidden] { display: none; }
+.guide-backup-new:hover { border-color: var(--guide-accent); color: var(--guide-accent); }
+
+/* ---- Sinal "ao vivo" do card de posse ----------------------- */
+.guide-owned-live .guide-confirm-dot {
+  flex: none; display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--guide-accent); box-shadow: 0 0 0 7px #ff530024;
+  animation: guide-pulse 1.8s ease-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .guide-owned-live .guide-confirm-dot { animation: none; }
+}
+
+/* ---- Responsivo --------------------------------------------- */
+@media (max-width: 980px) {
+  .guide-models { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .guide-bar { min-height: 54px; }
+  .guide-bar > a, .guide-languages summary, .guide-languages nav a { min-height: 44px; display: flex; align-items: center; }
+  .guide-bar > a { padding-right: 12px; }
+  .device-guide { margin-top: 20px; margin-bottom: 32px; }
+  .device-guide h1 { font-size: 2.05rem; margin-bottom: 12px; }
+  .guide-steps { gap: 4px 12px; margin-bottom: 16px; }
+  .guide-steps a { display: inline-flex; align-items: center; min-height: 44px; }
+  .guide-picker { padding: 18px 14px 14px; }
+  .guide-picker h2 { font-size: clamp(1.5rem, 6.8vw, 2rem); }
+  .guide-picker > p { margin-top: 8px; font-size: .94rem; line-height: 1.4; }
+  .guide-steps li { gap: 5px; font-size: .85rem; }
+  .step-number { width: 21px; height: 21px; }
+  .guide-split { grid-template-columns: 1fr; }
+  .guide-final { margin-top: 20px; }
+  .guide-final .guide-backup { padding: 20px 14px 14px; box-shadow: 0 12px 30px #0a0a0a12; }
+  .guide-backup-copy h1 { font-size: clamp(1.7rem, 8vw, 2.4rem); }
+  .guide-backup-copy p { font-size: .94rem; }
+  .guide-backup-note { padding: 10px 11px; }
+  .guide-backup-controls { margin-top: 24px; padding-top: 20px; }
+  .guide-word-options { gap: 7px; }
+  .guide-word-option { min-width: 0; min-height: 42px; padding-inline: 13px; font-size: .9rem; }
+  .guide-word-grid { gap: 8px; margin-top: 18px; }
+  .guide-word-field { min-height: 52px; padding-inline: 12px; gap: 8px; font-size: .9rem; }
+  .guide-word-clear { min-width: 40px; padding-inline: 8px; font-size: .78rem; }
+  .guide-art { min-height: 224px; }
+  .guide-intro-art img { width: 175px; }
+  .cable-diagram { width: 128px; height: 140px; }
+  .guide-models { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 16px; }
+  .guide-model { display: grid; grid-template-columns: 58px minmax(0, 1fr) 20px; align-items: center; gap: 12px; padding: 8px 12px; min-height: 68px; }
+  .guide-model img { width: 58px; height: 52px; }
+  .guide-model-copy { gap: 3px; }
+  .guide-model-copy strong { font-size: 1rem; }
+  .guide-model-copy small { font-size: .82rem; }
+  .model-arrow { position: static; justify-self: end; }
+  .guide-back { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; }
+  .guide-summary .guide-action { width: 100%; }
+  .guide-ios summary { min-height: 44px; padding-block: 12px; }
+  .guide-summary { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .guide-pair { padding: 20px 14px; }
+  .guide-pair-option { padding: 16px 14px; gap: 14px; }
+  .guide-pair-icon { width: 44px; height: 44px; }
+  .guide-preview-stages li { padding-left: 38px; }
+}
+
+/* ---- Animações ---------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*) { animation-duration: .58s; animation-timing-function: cubic-bezier(.22, .8, .2, 1); }
+  ::view-transition-old(root) { animation: none; opacity: 0; }
+  ::view-transition-new(root) { animation: none; }
+  .guide-copy, .guide-picker > h2, .guide-model, .guide-pair-option { animation: guide-enter .48s cubic-bezier(.2, .75, .23, 1) backwards; }
+  .guide-model:nth-child(2) { animation-delay: 60ms; }
+  .guide-model:nth-child(3) { animation-delay: 120ms; }
+  .guide-model:nth-child(4) { animation-delay: 180ms; }
+  .guide-action:hover span { transform: translateX(3px); }
+  .guide-model img, .guide-action span { transition: transform .3s cubic-bezier(.2, .75, .23, 1); }
+  .guide-intro-art img { animation: guide-device-in 1.1s cubic-bezier(.18, .7, .2, 1) both; }
+  .guide-orbit { animation: guide-orbit-in 1.4s ease-out both; }
+  .guide-intro-art[data-animated] img {
+    animation: guide-device-in 1.1s cubic-bezier(.18, .7, .2, 1) backwards,
+               guide-float 5.2s ease-in-out 1.1s infinite;
+  }
+  .guide-intro-art[data-animated] .guide-orbit {
+    animation: guide-orbit-in 1.4s ease-out backwards, guide-orbit-breathe 5.2s ease-in-out 1.4s infinite;
+  }
+  .guide-intro-art[data-animated]::before {
+    content: ""; position: absolute; width: 38%; height: 10%; left: 31%; top: 78%; pointer-events: none;
+    background: radial-gradient(ellipse, #0a0a0a29, transparent 70%);
+    animation: guide-shadow 5.2s ease-in-out 1.1s infinite;
+  }
+  .guide-intro-art[data-paused] img, .guide-intro-art[data-paused] .guide-orbit,
+  .guide-intro-art[data-paused]::before { animation-play-state: paused; }
+  .guide-cable { animation: guide-plug-in 2s cubic-bezier(.22, .68, .25, 1) both; }
+  .guide-preview[data-stage="2"] .guide-cable { animation: guide-plug-in 2s cubic-bezier(.22, .68, .25, 1) both; }
+  .guide-preview[data-stage="2"] .guide-ripple { animation: guide-seat-ring .75s ease-out 1.65s 2; }
+  .guide-ripple { animation: guide-seat-ring .75s ease-out 1.65s 2; }
+  .guide-summary { animation: guide-summary-in .65s cubic-bezier(.16, .78, .25, 1) 1.75s backwards; }
+  .guide-summary:focus-within { animation: none; }
+
+  /* 📶 Ondas do pareamento Bluetooth. */
+  .guide-preview[data-mode="bluetooth"] .guide-bt-waves { opacity: 1; }
+  .guide-preview[data-mode="bluetooth"][data-stage] .guide-bt-waves i { animation: guide-bt-pulse 2.4s ease-out infinite; }
+  .guide-preview[data-mode="bluetooth"][data-stage] .guide-bt-waves i:nth-child(2) { animation-delay: .8s; }
+  .guide-preview[data-mode="bluetooth"][data-stage] .guide-bt-waves i:nth-child(3) { animation-delay: 1.6s; }
+  .guide-preview[data-mode="bluetooth"][data-stage="3"] .guide-bt-waves { opacity: 0; transition: opacity .4s ease-out; }
+  .guide-preview[data-mode="bluetooth"] .guide-bt-badge { animation: guide-badge-in .5s ease-out both; }
+}
+@keyframes guide-enter { from { transform: translateY(12px); opacity: 0; } }
+@keyframes guide-arc-spin { to { transform: translateY(-50%) rotate(360deg); } }
+@keyframes guide-device-in { from { transform: translateY(20px) rotate(-2deg); opacity: .2; } to { transform: translateY(0) rotate(-8deg); } }
+@keyframes guide-orbit-in { from { transform: scale(.83); opacity: .2; } }
+@keyframes guide-plug-in { 0% { transform: translateY(44px); opacity: 0; } 24%, 44% { transform: translateY(28px); opacity: 1; } 87%, 100% { transform: translateY(0); } }
+@keyframes guide-seat-ring { 0% { transform: scale(.55); opacity: 0; } 20% { opacity: .65; } 100% { transform: scale(3); opacity: 0; } }
+@keyframes guide-summary-in { from { transform: translateY(8px); opacity: 0; visibility: hidden; } to { visibility: visible; } }
+@keyframes guide-float {
+  0%, 100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-8px) rotate(-6deg); }
+}
+@keyframes guide-orbit-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+@keyframes guide-shadow {
+  0%, 100% { transform: scaleX(1); opacity: .85; }
+  50% { transform: scaleX(.85); opacity: .55; }
+}
+@keyframes guide-bt-pulse {
+  0% { transform: scale(.4); opacity: 0; }
+  25% { opacity: .55; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+@keyframes guide-badge-in {
+  from { transform: translateX(-50%) translateY(6px); opacity: 0; }
+  to { transform: translateX(-50%); opacity: 1; }
+}

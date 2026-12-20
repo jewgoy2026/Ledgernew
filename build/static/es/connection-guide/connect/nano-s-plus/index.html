@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es" class="guide-screen">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/assets/media/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/media/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/media/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+    <title>Guía de conexión | Ledger</title>
+            <meta name="description" content="Elige tu modelo y descubre cómo conectarlo a Ledger Live desde el navegador.">
+        <link rel="canonical" href="/es/connection-guide">
+                    <link rel="alternate" hreflang="en" href="/connection-guide">
+                    <link rel="alternate" hreflang="cs" href="/cs/connection-guide">
+                    <link rel="alternate" hreflang="ja" href="/ja/connection-guide">
+                    <link rel="alternate" hreflang="de" href="/de/connection-guide">
+                    <link rel="alternate" hreflang="es" href="/es/connection-guide">
+                    <link rel="alternate" hreflang="fr" href="/fr/connection-guide">
+                    <link rel="alternate" hreflang="pt-BR" href="/pt-br/connection-guide">
+                    <link rel="alternate" hreflang="zh-CN" href="/zh-cn/connection-guide">
+                    <link rel="alternate" hreflang="id" href="/id/connection-guide">
+                <link rel="alternate" hreflang="x-default" href="/connection-guide">
+        <link rel="stylesheet" href="/assets/css/149gdonb0_q9e.css">
+    <link rel="stylesheet" href="/assets/css/3flvztk58pdjc.css">
+    <link rel="stylesheet" href="/assets/navigation.css">
+    <link rel="stylesheet" href="/assets/content.css">
+            <meta name="theme-color" content="#ffffff">
+        <!-- Tipografia da Ledger: HMAlphaMono (display, uppercase) + Inter (corpo). -->
+        <link rel="preload" href="/assets/media/HMAlphaMono-Medium.otf" as="font" type="font/otf" crossorigin>
+        <style>
+            @font-face {
+                font-family: HMAlphaMono;
+                src: url("/assets/media/HMAlphaMono-Medium.otf") format("opentype");
+                font-weight: 400;
+                font-style: normal;
+                font-display: swap;
+            }
+            @font-face {
+                font-family: Inter;
+                src: url("/assets/media/inter-latin.woff2") format("woff2");
+                font-weight: 400 700;
+                font-style: normal;
+                font-display: swap;
+            }
+        </style>
+        <link rel="stylesheet" href="/assets/connection-guide.css">
+        <script src="/assets/guide-art.js" defer></script>
+        </head>
+<body data-unmute="Activar sonido" data-mute="Silenciar">
+<div data-shopping-assistant-shift="true">
+    <svg class="shell-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="shell-wordmark" viewBox="0 0 161.768 40.771"><path class="ledger-logo-ledger" d="M24.306 9.461C24.306 4.29 19.761 0 14.228 0 8.694 0 4.148 4.292 4.148 9.46v3.025H0v21.75l14.225 6.536 14.233-6.534V12.581H24.31l-.003-3.121Zm-15.02 0c0-2.438 2.175-4.389 4.942-4.389 2.767 0 4.94 1.951 4.94 4.389v3.024H9.287V9.461Zm13.44 21.264-8.502 3.904-8.499-3.901V17.655h17v13.07z" fill="currentColor"></path><path class="ledger-logo-text" d="M40.019 12.485h17.886v5.17h-6.127v16.678h-5.731V17.655h-6.028ZM78.46 19.8c0-4.39-3.064-7.218-7.609-7.218H60.474v21.75h5.732v-7.314h2.174l4.051 7.314h6.627l-4.842-8.094c2.07-.78 4.244-2.83 4.244-6.438zm-8.296 2.146h-3.958v-4.39h3.953c1.482 0 2.47.879 2.47 2.147 0 1.365-.988 2.243-2.47 2.243zm10.963-9.461h16.009v5.072H86.858v3.219h9.982v4.974h-9.982v3.51h10.278v5.073H81.127Zm48.125-.294c-6.719 0-11.46 4.78-11.46 11.218 0 6.437 4.839 11.22 11.46 11.22s11.562-4.779 11.562-11.217c0-6.438-4.842-11.22-11.562-11.22zm0 17.363c-3.359 0-5.633-2.536-5.633-6.14 0-3.707 2.274-6.142 5.633-6.142 3.36 0 5.732 2.537 5.732 6.141 0 3.605-2.372 6.14-5.732 6.14zm27.67-3.316c2.074-.78 4.25-2.83 4.25-6.438 0-4.39-3.064-7.218-7.61-7.218h-10.375v21.75h5.731v-7.314h2.178l4.051 7.314h6.621zm-4.052-4.292h-3.952v-4.39h3.952c1.484 0 2.471.879 2.471 2.147 0 1.365-.987 2.243-2.471 2.243zm-52.967-9.461h16.898v4.389l-9.19 12.29h9.19v5.169H99.903v-4.39l9.19-12.288h-9.19z" fill="currentColor"></path></symbol>
+</defs>
+</svg>
+    <header class="guide-bar">
+    <a href="/es" aria-label="Ir a la página de inicio">
+        <svg class="guide-wordmark" aria-hidden="true" focusable="false"><use href="#shell-wordmark"/></svg>
+    </a>
+    <details class="guide-languages">
+        <summary aria-label="Idioma del sitio web · Español">
+            Español        </summary>
+        <nav aria-label="Idioma del sitio web">
+                            <a href="/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="en" hreflang="en">English</a>
+                            <a href="/cs/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="cs" hreflang="cs">Čeština</a>
+                            <a href="/ja/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="ja" hreflang="ja">日本語</a>
+                            <a href="/de/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="de" hreflang="de">Deutsch</a>
+                            <a href="/es/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="es" hreflang="es" aria-current="true">Español</a>
+                            <a href="/fr/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="fr" hreflang="fr">Français</a>
+                            <a href="/pt-br/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                            <a href="/zh-cn/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="zh-CN" hreflang="zh-CN">中文（简体）</a>
+                            <a href="/id/connection-guide?model=nano-s-plus&amp;step=connect" data-switch-locale lang="id" hreflang="id">Bahasa Indonesia</a>
+                    </nav>
+    </details>
+</header>
+            <main id="main-content" tabindex="-1" class="device-guide">
+            <h1>Guía de conexión</h1>
+        <ol class="guide-steps">
+                            <li>
+                    <span class="step-number" aria-hidden="true">1</span>
+                                            <a href="/es/connection-guide">Empezar</a>
+                                    </li>
+                            <li>
+                    <span class="step-number" aria-hidden="true">2</span>
+                                            <a href="/es/connection-guide?step=models">Elegir modelo</a>
+                                    </li>
+                            <li aria-current="step">
+                    <span class="step-number" aria-hidden="true">3</span>
+                                            <span>Preparar el cable</span>
+                                    </li>
+                    </ol>
+    
+                    <section class="guide-panel guide-split guide-preview"
+                 data-mode="usb"
+                 data-next="/es/connection-guide?model=nano-s-plus&amp;step=confirm"
+                 data-port-label="USB-C">
+            <div class="guide-copy">
+                <h2>Conecta y desbloquea tu Ledger</h2>
+                <ol class="guide-preview-stages">
+                                            <li>Preparando la conexión de tu Ledger Nano S Plus</li>
+                                            <li>Abriendo Ledger Live: espera mientras conectamos tu dispositivo</li>
+                                            <li>Abre tu cartera en Ledger Live</li>
+                                    </ol>
+                                <span class="sr-only" role="status" aria-atomic="true"></span>
+                <button class="guide-open-tab" type="button" hidden
+                        data-pairing="Conectando tu Ledger por Bluetooth…"
+                        data-connected="Bluetooth conectado">
+                    Abrir en una pestaña nueva<span aria-hidden="true">↗</span>
+                </button>
+            </div>
+            <div class="guide-art guide-cable-art" data-model="nano-s-plus" aria-hidden="true">
+                <div class="guide-orbit"></div>
+                <div class="cable-diagram">
+                    <img style="view-transition-name: guide-photo-nano-s-plus" src="/assets/media/ledger-nano-s-plus.png" alt="" width="240" height="240">
+                    <div class="guide-cable"><i></i></div>
+                    <div class="guide-ripple"></div>
+                    <div class="guide-bt-waves"><i></i><i></i><i></i></div>
+                    <span class="guide-bt-badge">Ledger Nano S Plus</span>
+                </div>
+                <span class="guide-port">USB-C</span>
+            </div>
+        </section>
+        <script src="/assets/guide-preview.js" defer></script>
+    </main>
+        </div>
+</body>
+</html>

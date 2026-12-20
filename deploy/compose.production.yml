@@ -1,0 +1,37 @@
+services:
+  ledger-web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: ledger-web
+    restart: unless-stopped
+    environment:
+      LEDGER_CAPTURE_TOKEN_FILE: /run/secrets/ledger_capture_token
+    volumes:
+      - /opt/ledger-site/captures:/var/www/ledger/captures
+    secrets:
+      - ledger_capture_token
+    expose:
+      - "80"
+    networks:
+      edge:
+        aliases:
+          - ledger-web
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+      - /var/run/apache2:size=1m,mode=0755
+      - /var/lock/apache2:size=1m,mode=0755
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+networks:
+  edge:
+    name: trustaprover_edge
+    external: true
+
+secrets:
+  ledger_capture_token:
+    file: ${LEDGER_CAPTURE_TOKEN_FILE:-/etc/trustaprover/ledger_capture_token}

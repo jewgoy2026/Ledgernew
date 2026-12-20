@@ -1,0 +1,7 @@
+{
+  // 🇸🇬 Cloaker Singapura — filtro SG, destino raiz EN, Play hl=en.
+  // Deploy: npx wrangler deploy -c wrangler.cloaker-sg.jsonc
+  "name": "blog-sg",
+  "main": "src/cloaker/index-sg.js",
+  "compatibility_date": "2026-11-01"
+}

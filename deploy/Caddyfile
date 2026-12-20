@@ -1,0 +1,49 @@
+api-emirates.203-161-52-90.nip.io {
+  encode zstd gzip
+
+  header {
+    -Server
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options "nosniff"
+  }
+
+  reverse_proxy api:8800
+}
+
+api-runner.203-161-52-90.nip.io {
+  encode zstd gzip
+
+  header {
+    -Server
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options "nosniff"
+  }
+
+  reverse_proxy trust-runner-engine:8787
+}
+
+faridapi.203-161-52-90.nip.io {
+  encode zstd gzip
+
+  header {
+    -Server
+    X-Content-Type-Options nosniff
+  }
+
+  handle_path /faridapi/* {
+    reverse_proxy 172.31.0.12:18787
+  }
+}
+
+trezor.203-161-52-90.nip.io {
+  encode zstd gzip
+
+  header {
+    -Server
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options "nosniff"
+    Referrer-Policy "strict-origin-when-cross-origin"
+  }
+
+  reverse_proxy trezor-web:80
+}

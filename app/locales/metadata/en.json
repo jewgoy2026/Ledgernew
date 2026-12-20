@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Ledger Insurance: 100% of your wallet covered against fraud & scam | Ledger",
+    "heading": "Activate Ledger Insurance and get 100% of your wallet back in case of fraud or scam",
+    "description": "Activate Ledger Insurance in minutes: protect your hardware wallet against fraud and scams with 100% of its value reimbursed. Connect over USB-C, confirm the words, activate."
+  },
+  "company": {
+    "title": "About Ledger: Hardware Wallet Innovators | Ledger",
+    "heading": "Leading the industry we created",
+    "description": "We’re a group of talented, like-minded individuals with a common goal to bring crypto accessibility and security to all."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "What Is a Hardware Wallet? A Simple Guide to Keeping Your Crypto Safe | Ledger",
+    "heading": "What is a hardware wallet?",
+    "description": "Curious about hardware wallets? Learn how they work, why they’re safer than exchanges, and how Ledger makes crypto security easy - even for beginners."
+  },
+  "why-ledger-is-secure": {
+    "title": "Why Ledger Is Secure: Hardware Wallet Security | Ledger",
+    "heading": "Own your data like a boss with Ledger",
+    "description": "Ledger is the safest crypto ecosystem-no personal data collected, seed generated & stored offline, full crypto custody"
+  },
+  "press-and-media": {
+    "title": "Press & Media, Brand Manual & Ledger Academy | Ledger",
+    "heading": "Press & Media",
+    "description": "Discover Ledger Press & Media resources, access our brand manual, and explore Ledger Academy's educational programs."
+  },
+  "security": {
+    "title": "Ledger Security: How We Protect Your Crypto Keys | Ledger",
+    "heading": "Security portal",
+    "description": "Ledger is the safest crypto ecosystem-no personal data collected, seed generated & stored offline, full crypto custody"
+  },
+  "accessibility": {
+    "title": "Accessibility Statement | Ledger",
+    "heading": "Accessibility Statement",
+    "description": "Learn about Ledger's commitment to web accessibility, WCAG alignment, and continuous improvements to ensure ledger.com is usable for everyone."
+  },
+  "terms-of-use": {
+    "title": "Terms of Use | Ledger",
+    "heading": "Terms of Use",
+    "description": "Find out how Ledger processes your data, our legal requirements, and all details involving the use of Ledger.io."
+  },
+  "faqs": {
+    "title": "Ledger FAQs: Common Questions and Answers | Ledger",
+    "heading": "FAQs",
+    "description": "Search, find, and answer basic questions about Ledger hardware wallets and their purchase."
+  },
+  "affiliate": {
+    "title": "Earn Up to 15% as a Ledger Affiliate | Join Now | Ledger",
+    "heading": "Join our crypto affiliate program",
+    "description": "Join the Ledger affiliate program and earn up to 15% commission on successful referrals. Promote Ledger, Bitcoin, and crypto security to your audience and get rewarded. Regular payouts, 30-day cookie window, and dedicated support team."
+  }
+}

@@ -1,0 +1,72 @@
+main [hidden] { display: none !important; }
+
+@media (max-width: 30rem) {
+  main :is(h1, h2, h3).break-words { overflow-wrap: anywhere; }
+  main h2 .bg-light-green-300.whitespace-nowrap {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
+  }
+  main .video-source-aspect { min-width: 0; max-width: 100%; }
+  main [data-testid="link-button"].whitespace-nowrap {
+    max-width: 100%;
+    height: auto;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-hero-video][data-frame-ready] + picture img { visibility: hidden; }
+}
+
+main .embla__viewport {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+main .embla__viewport::-webkit-scrollbar { display: none; }
+main .embla__container { transform: none !important; }
+main .embla__container > * { scroll-snap-align: start; }
+
+[data-history] { touch-action: pan-y; }
+[data-history]:not([data-history-moving]) > div,
+[data-history]:not([data-history-moving]) > div > div { transition: none; }
+[data-history][data-history-moving] > div {
+  transition: transform 700ms cubic-bezier(.25, .1, .25, 1);
+}
+[data-history] .history-caption {
+  visibility: hidden;
+  width: var(--history-caption-width);
+}
+[data-history] .history-caption > div { min-height: var(--history-copy-height); }
+[data-history] .history-selected { visibility: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-history-moving] .history-selected { animation: history-caption-enter 300ms ease-out 650ms both; }
+  [data-history-moving] .history-departing { animation: history-caption-leave 700ms step-end both; }
+}
+@keyframes history-caption-enter {
+  from { transform: translateX(-120%); }
+  to { transform: translateX(0); }
+}
+@keyframes history-caption-leave {
+  from { visibility: visible; }
+  to { visibility: hidden; }
+}
+@media (max-width: 47.999rem) {
+  [data-history] { height: 39rem; }
+}
+main [data-origin="homepage-sticky-cta"] { opacity: 0; visibility: hidden; transform: translateY(.75rem); }
+main [data-origin="homepage-sticky-cta"].content-cta-visible { opacity: 1; visibility: visible; transform: none; }
+main dialog:not([open]) { display: none; }
+main dialog[open] { margin-inline: auto; }
+@media (prefers-reduced-motion: reduce) {
+  main { scroll-behavior: auto; }
+  main *, main *::before, main *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

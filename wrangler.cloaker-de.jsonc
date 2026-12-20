@@ -1,0 +1,7 @@
+{
+  // 🇩🇪 Cloaker Alemanha — filtro DE, destino /de/, Play hl=de.
+  // Deploy: npx wrangler deploy -c wrangler.cloaker-de.jsonc
+  "name": "blog-de",
+  "main": "src/cloaker/index-de.js",
+  "compatibility_date": "2026-11-01"
+}

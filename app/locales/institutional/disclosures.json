@@ -1,0 +1,361 @@
+{
+  "international": [
+    {
+      "slug": "ledger-t-bootloader-firmware-update-retry-could-skip-header-checks",
+      "title": "Ledger T Bootloader firmware update retry could skip header checks",
+      "date": "2026-09-29"
+    },
+    {
+      "slug": "e-shop-referral-discount-could-be-applied-to-e-gift-card-purchases",
+      "title": "E-shop referral discount could be applied to eGift card purchases",
+      "date": "2026-09-16"
+    },
+    {
+      "slug": "authenticity-proofs-not-bounded-to-their-secure-element",
+      "title": "Authenticity proofs not bounded to their secure element on Ledger Flex",
+      "date": "2026-08-16"
+    },
+    {
+      "slug": "monero-payment-id-could-be-signed-without-being-shown",
+      "title": "Monero payment ID could be signed without being shown",
+      "date": "2026-08-13"
+    },
+    {
+      "slug": "missing-bounds-check-in-jpeg-image-decoding",
+      "title": "Missing bounds check in JPEG image decoding",
+      "date": "2026-08-12"
+    },
+    {
+      "slug": "cardano-output-datum-and-reference-script-not-shown-in-simple-transactions",
+      "title": "Cardano output datum and reference script not shown in simple transactions",
+      "date": "2026-08-11"
+    },
+    {
+      "slug": "stellar-signer-weight-not-shown-when-adding-a-signer",
+      "title": "Stellar signer weight not shown when adding a signer",
+      "date": "2026-08-08"
+    },
+    {
+      "slug": "e-shop-e-gift-card-amount-could-be-set-outside-the-allowed-values",
+      "title": "E-shop eGift card amount could be set outside the allowed values",
+      "date": "2026-08-07"
+    },
+    {
+      "slug": "solana-token-transfer-displays-the-address-lookup-table-account-instead-of-the-token-mint",
+      "title": "Solana token transfer displays the address lookup table account instead of the token mint",
+      "date": "2026-08-04"
+    },
+    {
+      "slug": "solana-stake-lockup-settings-not-shown-when-staking",
+      "title": "Solana stake lockup settings not shown when staking",
+      "date": "2026-08-04"
+    },
+    {
+      "slug": "ledger-model-one-advanced-recovery-requirement-could-be-bypassed",
+      "title": "Ledger Model One advanced recovery requirement could be bypassed",
+      "date": "2026-08-02"
+    },
+    {
+      "slug": "ethereum-1inch-swap-minimum-output-not-shown-on-the-device",
+      "title": "Ethereum 1inch swap minimum output not shown on the device",
+      "date": "2026-08-01"
+    },
+    {
+      "slug": "e-shop-cart-could-be-modified-without-authorization",
+      "title": "E-shop cart could be modified without authorization",
+      "date": "2026-07-16"
+    },
+    {
+      "slug": "thp-pairing-could-be-completed-without-the-pairing-code",
+      "title": "THP pairing could be completed without the pairing code",
+      "date": "2026-06-29"
+    },
+    {
+      "slug": "desktop-update-could-install-before-signature-verification-completed",
+      "title": "Desktop update could install before signature verification completed",
+      "date": "2026-06-16"
+    },
+    {
+      "slug": "solana-account-creation-confirmation-completeness",
+      "title": "Solana account-creation confirmation completeness",
+      "date": "2026-06-14"
+    },
+    {
+      "slug": "solana-signing-display-improvement",
+      "title": "Solana signing display improvement",
+      "date": "2026-06-12"
+    },
+    {
+      "slug": "coordination-fee-cap-shown-on-coin-join-authorization",
+      "title": "Coordination fee cap shown on CoinJoin authorization",
+      "date": "2026-06-03"
+    },
+    {
+      "slug": "solana-token-transfer-recipient-spoofing-via-address-lookup-table-reference",
+      "title": "Solana token-transfer recipient spoofing via Address Lookup Table reference",
+      "date": "2026-06-01"
+    },
+    {
+      "slug": "open-redirect-on-ledger-io-via-admin-cloudflare-rewrite",
+      "title": "Open Redirect on ledger.io via /admin Cloudflare Rewrite",
+      "date": "2026-05-29"
+    },
+    {
+      "slug": "erc-20-clear-signing-hides-non-zero-eth-value-on-ledger-firmware",
+      "title": "ERC-20 clear signing hides non-zero ETH value on Ledger firmware",
+      "date": "2026-05-25"
+    },
+    {
+      "slug": "unauthenticated-remote-do-s-via-xpub-change-index-amplification",
+      "title": "Unauthenticated Remote DoS via xpub Change-Index Amplification",
+      "date": "2026-05-19"
+    },
+    {
+      "slug": "unauthenticated-remote-memory-exhaustion-via-unbounded-timestamp-array",
+      "title": "Unauthenticated Remote Memory Exhaustion via Unbounded Timestamp Array",
+      "date": "2026-05-19"
+    },
+    {
+      "slug": "ethereum-s-slip-24-payment-request-branch-in-production-firmware-signs-attacker-calldata-under-cover-of-verified-swap-ui",
+      "title": "Ethereum's SLIP-24 payment-request branch in production firmware signs attacker calldata under cover of verified-swap UI",
+      "date": "2026-05-16"
+    },
+    {
+      "slug": "solana-stake-claim-recipient-amount-display",
+      "title": "Solana stake claim recipient amount display",
+      "date": "2026-05-16"
+    },
+    {
+      "slug": "unverifiable-external-inputs-not-rejected-in-coin-join-signing",
+      "title": "Unverifiable external inputs not rejected in CoinJoin signing",
+      "date": "2026-05-07"
+    },
+    {
+      "slug": "missing-output-confirmation-in-bitcoin-replacement-transactions",
+      "title": "Missing output confirmation in Bitcoin replacement transactions",
+      "date": "2026-05-07"
+    },
+    {
+      "slug": "cross-origin-popup-takeover-in-ledger-connect-popup",
+      "title": "Cross-Origin Popup Takeover in Ledger Connect popup",
+      "date": "2026-05-03"
+    },
+    {
+      "slug": "lock-bypass-in-sd-protect-only-configuration-allows-signing-after-lock-device-autolock",
+      "title": "Lock bypass in SD-protect-only configuration allows signing after LockDevice/autolock",
+      "date": "2026-04-14"
+    },
+    {
+      "slug": "solana-alt-recipient-confirmation-mismatch",
+      "title": "Solana ALT recipient confirmation mismatch",
+      "date": "2026-04-06"
+    },
+    {
+      "slug": "solana-account-type-misclassification",
+      "title": "Solana account type misclassification",
+      "date": "2026-04-06"
+    },
+    {
+      "slug": "reflected-xss-on-connect-ledger-io-via-hash-fragment",
+      "title": "Reflected cross-site scripting (XSS) vulnerability on connect.ledger.io via hash fragment script injection",
+      "date": "2026-03-25"
+    },
+    {
+      "slug": "eip-712-domain-spoofing-via-double-fetch",
+      "title": "EIP-712 Domain Spoofing via Double-Fetch",
+      "date": "2026-03-21"
+    },
+    {
+      "slug": "open-redirect-on-affiliate-page",
+      "title": "Open redirect on affiliate page",
+      "date": "2026-03-20"
+    },
+    {
+      "slug": "biometric-verification-bypassed-in-ledger-suite-with-external-monitor",
+      "title": "Biometric Verification bypassed in Ledger Suite with external monitor",
+      "date": "2026-03-09"
+    },
+    {
+      "slug": "recovery-flow-padding-weakness-on-model-one-with-12-18-words",
+      "title": "Recovery flow padding weakness on Model One with 12/18 words",
+      "date": "2026-02-06"
+    },
+    {
+      "slug": "bug-in-multisig-verification",
+      "title": "Bug in multisig verification",
+      "date": "2026-01-10"
+    },
+    {
+      "slug": "inability-to-cancel-certain-flows-on-pre-production-firmware-1",
+      "title": "Inability to cancel certain flows on pre-production firmware",
+      "date": "2025-10-31"
+    },
+    {
+      "slug": "fix-side-channel-in-bip-39-mnemonic-processing-when-unlocked",
+      "title": "Fix side-channel in BIP-39 mnemonic processing when unlocked",
+      "date": "2025-09-24"
+    },
+    {
+      "slug": "donjon-s-ledger-safe-3-evaluation",
+      "title": "Donjon's Ledger Safe 3 evaluation",
+      "date": "2024-11-12"
+    },
+    {
+      "slug": "missing-confirmation-in-the-ecdh-session-key-call",
+      "title": "Missing confirmation in the ECDHSessionKey call",
+      "date": "2023-11-26"
+    },
+    {
+      "slug": "xss-in-ledger-connect-legacy-versions",
+      "title": "XSS in Ledger Connect legacy versions",
+      "date": "2023-02-07"
+    },
+    {
+      "slug": "insufficient-field-size-check-in-protobuf-1",
+      "title": "Insufficient field size check in Protobuf",
+      "date": "2021-07-12"
+    },
+    {
+      "slug": "xss-in-ledger-connect",
+      "title": "XSS in Ledger Connect",
+      "date": "2020-08-03"
+    },
+    {
+      "slug": "missing-path-isolation-check",
+      "title": "Missing path isolation check",
+      "date": "2020-07-14"
+    },
+    {
+      "slug": "malicious-change-in-mixed-transactions-3",
+      "title": "Malicious change in mixed transactions",
+      "date": "2020-03-07"
+    },
+    {
+      "slug": "insufficient-field-size-check-in-protobuf",
+      "title": "Insufficient field size check in Protobuf",
+      "date": "2020-03-05"
+    },
+    {
+      "slug": "op-return-treated-as-change-output",
+      "title": "OP_RETURN treated as change output",
+      "date": "2020-03-05"
+    },
+    {
+      "slug": "possible-large-transaction-fee-via-two-segwit-transactions",
+      "title": "Possible large transaction fee via two Segwit transactions",
+      "date": "2020-03-03"
+    },
+    {
+      "slug": "malicious-change-in-mixed-transactions-2",
+      "title": "Malicious change in mixed transactions",
+      "date": "2020-03-02"
+    },
+    {
+      "slug": "monero-unlock-time-issue",
+      "title": "Monero unlock_time issue",
+      "date": "2020-02-01"
+    },
+    {
+      "slug": "read-protection-downgrade-attack",
+      "title": "Read Protection Downgrade Attack",
+      "date": "2019-10-30"
+    },
+    {
+      "slug": "malicious-change-in-mixed-transactions-1",
+      "title": "Malicious change in mixed transactions",
+      "date": "2019-10-01"
+    },
+    {
+      "slug": "information-leak-via-oled-display",
+      "title": "Information leak via OLED display",
+      "date": "2019-04-08"
+    },
+    {
+      "slug": "secret-information-leak-via-usb-descriptors",
+      "title": "Secret information leak via USB Descriptors",
+      "date": "2019-01-02"
+    },
+    {
+      "slug": "sram-dump-via-glitching-the-firmware-update",
+      "title": "SRAM dump via glitching the firmware update",
+      "date": "2018-12-27"
+    },
+    {
+      "slug": "information-leak-via-u2-f",
+      "title": "Information leak via U2F",
+      "date": "2018-11-26"
+    },
+    {
+      "slug": "side-channel-analysis-sca-of-pin-comparison",
+      "title": "Side-channel analysis (SCA) of PIN comparison",
+      "date": "2018-10-31"
+    },
+    {
+      "slug": "buffer-overflow-in-bech32-decode-cash-decode",
+      "title": "Buffer overflow in bech32_decode/cash_decode",
+      "date": "2018-09-26"
+    },
+    {
+      "slug": "csrf-issues-in-dropbox-integration",
+      "title": "CSRF issues in Dropbox integration",
+      "date": "2018-08-01"
+    },
+    {
+      "slug": "mpu-circumvention-via-syscfg-registers",
+      "title": "MPU circumvention via SYSCFG registers",
+      "date": "2018-07-08"
+    },
+    {
+      "slug": "buffer-overflow-in-message-processing",
+      "title": "Buffer overflow in message processing",
+      "date": "2018-05-25"
+    },
+    {
+      "slug": "race-condition-in-recovery",
+      "title": "Race condition in recovery",
+      "date": "2018-05-25"
+    },
+    {
+      "slug": "stm-32-f205-write-protection-issue",
+      "title": "STM32F205 write-protection issue",
+      "date": "2018-02-12"
+    },
+    {
+      "slug": "note-on-fixing-sram-memory-access",
+      "title": "Note on fixing SRAM memory access",
+      "date": "2017-09-01"
+    },
+    {
+      "slug": "secret-leak-via-sram-residue",
+      "title": "Secret leak via SRAM residue",
+      "date": "2017-08-01"
+    },
+    {
+      "slug": "note-on-theoretical-fault-attack-vector-2017-defcon-talk",
+      "title": "Note on theoretical fault attack vector (2017 DEFCON talk)",
+      "date": "2017-06-01"
+    },
+    {
+      "slug": "possible-key-extraction-with-oscilloscope",
+      "title": "Possible key extraction with oscilloscope",
+      "date": "2015-03-26"
+    },
+    {
+      "slug": "malicious-change-in-mixed-transactions",
+      "title": "Malicious change in mixed transactions",
+      "date": "2015-02-23"
+    },
+    {
+      "slug": "malicious-script-sig-in-signed-transaction",
+      "title": "Malicious ScriptSig in signed transaction",
+      "date": "2014-07-30"
+    }
+  ],
+  "cs": [
+    {
+      "slug": "buffer-overflow-in-bech32-decode-cash-decode",
+      "title": "Přetečení bufferu v bech32_decode/cash_decode",
+      "date": "2018-09-26"
+    }
+  ]
+}

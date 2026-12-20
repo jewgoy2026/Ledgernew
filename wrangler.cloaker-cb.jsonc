@@ -1,0 +1,7 @@
+{
+  // 🚌 Cloaker ClickBus-front — filtro BR, destino clickbus-front.
+  // Deploy: npx wrangler deploy -c wrangler.cloaker-cb.jsonc
+  "name": "passagens-cloaker",
+  "main": "src/cloaker/index-cb.js",
+  "compatibility_date": "2026-11-01"
+}

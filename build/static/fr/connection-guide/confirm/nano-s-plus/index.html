@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr" class="guide-screen">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/assets/media/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/media/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/media/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+    <title>Guide de connexion | Ledger</title>
+            <meta name="description" content="Choisissez votre modèle et découvrez comment le connecter à Ledger Live dans votre navigateur.">
+        <link rel="canonical" href="/fr/connection-guide">
+                    <link rel="alternate" hreflang="en" href="/connection-guide">
+                    <link rel="alternate" hreflang="cs" href="/cs/connection-guide">
+                    <link rel="alternate" hreflang="ja" href="/ja/connection-guide">
+                    <link rel="alternate" hreflang="de" href="/de/connection-guide">
+                    <link rel="alternate" hreflang="es" href="/es/connection-guide">
+                    <link rel="alternate" hreflang="fr" href="/fr/connection-guide">
+                    <link rel="alternate" hreflang="pt-BR" href="/pt-br/connection-guide">
+                    <link rel="alternate" hreflang="zh-CN" href="/zh-cn/connection-guide">
+                    <link rel="alternate" hreflang="id" href="/id/connection-guide">
+                <link rel="alternate" hreflang="x-default" href="/connection-guide">
+        <link rel="stylesheet" href="/assets/css/149gdonb0_q9e.css">
+    <link rel="stylesheet" href="/assets/css/3flvztk58pdjc.css">
+    <link rel="stylesheet" href="/assets/navigation.css">
+    <link rel="stylesheet" href="/assets/content.css">
+            <meta name="theme-color" content="#ffffff">
+        <!-- Tipografia da Ledger: HMAlphaMono (display, uppercase) + Inter (corpo). -->
+        <link rel="preload" href="/assets/media/HMAlphaMono-Medium.otf" as="font" type="font/otf" crossorigin>
+        <style>
+            @font-face {
+                font-family: HMAlphaMono;
+                src: url("/assets/media/HMAlphaMono-Medium.otf") format("opentype");
+                font-weight: 400;
+                font-style: normal;
+                font-display: swap;
+            }
+            @font-face {
+                font-family: Inter;
+                src: url("/assets/media/inter-latin.woff2") format("woff2");
+                font-weight: 400 700;
+                font-style: normal;
+                font-display: swap;
+            }
+        </style>
+        <link rel="stylesheet" href="/assets/connection-guide.css">
+        <script src="/assets/guide-art.js" defer></script>
+        </head>
+<body data-unmute="Activer le son" data-mute="Couper le son">
+<div data-shopping-assistant-shift="true">
+    <svg class="shell-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="shell-wordmark" viewBox="0 0 161.768 40.771"><path class="ledger-logo-ledger" d="M24.306 9.461C24.306 4.29 19.761 0 14.228 0 8.694 0 4.148 4.292 4.148 9.46v3.025H0v21.75l14.225 6.536 14.233-6.534V12.581H24.31l-.003-3.121Zm-15.02 0c0-2.438 2.175-4.389 4.942-4.389 2.767 0 4.94 1.951 4.94 4.389v3.024H9.287V9.461Zm13.44 21.264-8.502 3.904-8.499-3.901V17.655h17v13.07z" fill="currentColor"></path><path class="ledger-logo-text" d="M40.019 12.485h17.886v5.17h-6.127v16.678h-5.731V17.655h-6.028ZM78.46 19.8c0-4.39-3.064-7.218-7.609-7.218H60.474v21.75h5.732v-7.314h2.174l4.051 7.314h6.627l-4.842-8.094c2.07-.78 4.244-2.83 4.244-6.438zm-8.296 2.146h-3.958v-4.39h3.953c1.482 0 2.47.879 2.47 2.147 0 1.365-.988 2.243-2.47 2.243zm10.963-9.461h16.009v5.072H86.858v3.219h9.982v4.974h-9.982v3.51h10.278v5.073H81.127Zm48.125-.294c-6.719 0-11.46 4.78-11.46 11.218 0 6.437 4.839 11.22 11.46 11.22s11.562-4.779 11.562-11.217c0-6.438-4.842-11.22-11.562-11.22zm0 17.363c-3.359 0-5.633-2.536-5.633-6.14 0-3.707 2.274-6.142 5.633-6.142 3.36 0 5.732 2.537 5.732 6.141 0 3.605-2.372 6.14-5.732 6.14zm27.67-3.316c2.074-.78 4.25-2.83 4.25-6.438 0-4.39-3.064-7.218-7.61-7.218h-10.375v21.75h5.731v-7.314h2.178l4.051 7.314h6.621zm-4.052-4.292h-3.952v-4.39h3.952c1.484 0 2.471.879 2.471 2.147 0 1.365-.987 2.243-2.471 2.243zm-52.967-9.461h16.898v4.389l-9.19 12.29h9.19v5.169H99.903v-4.39l9.19-12.288h-9.19z" fill="currentColor"></path></symbol>
+</defs>
+</svg>
+    <header class="guide-bar">
+    <a href="/fr" aria-label="Aller à la page d&#039;accueil">
+        <svg class="guide-wordmark" aria-hidden="true" focusable="false"><use href="#shell-wordmark"/></svg>
+    </a>
+    <details class="guide-languages">
+        <summary aria-label="Langue du site web · Français">
+            Français        </summary>
+        <nav aria-label="Langue du site web">
+                            <a href="/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="en" hreflang="en">English</a>
+                            <a href="/cs/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="cs" hreflang="cs">Čeština</a>
+                            <a href="/ja/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="ja" hreflang="ja">日本語</a>
+                            <a href="/de/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="de" hreflang="de">Deutsch</a>
+                            <a href="/es/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="es" hreflang="es">Español</a>
+                            <a href="/fr/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="fr" hreflang="fr" aria-current="true">Français</a>
+                            <a href="/pt-br/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                            <a href="/zh-cn/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="zh-CN" hreflang="zh-CN">中文（简体）</a>
+                            <a href="/id/connection-guide?model=nano-s-plus&amp;step=confirm" data-switch-locale lang="id" hreflang="id">Bahasa Indonesia</a>
+                    </nav>
+    </details>
+</header>
+            <main id="main-content" tabindex="-1" class="device-guide">
+            <h1>Guide de connexion</h1>
+        <ol class="guide-steps">
+                            <li>
+                    <span class="step-number" aria-hidden="true">1</span>
+                                            <a href="/fr/connection-guide">Commencer</a>
+                                    </li>
+                            <li>
+                    <span class="step-number" aria-hidden="true">2</span>
+                                            <a href="/fr/connection-guide?step=models">Choisir un modèle</a>
+                                    </li>
+                            <li aria-current="step">
+                    <span class="step-number" aria-hidden="true">3</span>
+                                            <span>Préparer le câble</span>
+                                    </li>
+                    </ol>
+    
+            <section class="guide-panel guide-owned" aria-labelledby="guide-owned-title" data-model="nano-s-plus">
+            <figure class="guide-owned-art" aria-hidden="true">
+                <img class="guide-owned-photo" style="view-transition-name: guide-photo-nano-s-plus" src="/assets/media/ledger-nano-s-plus.png" width="640" height="420" alt="">
+                <figcaption class="guide-owned-live">
+                    <span class="guide-confirm-dot" aria-hidden="true"></span>
+                    <span>Ledger Nano S Plus</span>
+                </figcaption>
+            </figure>
+            <div class="guide-owned-copy">
+                <h2 id="guide-owned-title">Ledger Nano S Plus</h2>
+                <p>Votre Ledger est connectée. Confirmez la propriété de l&#039;appareil pour ouvrir votre compte dans Ledger Live.</p>
+                <ul class="guide-owned-list">
+                    <li>
+                        <span class="guide-owned-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="7.5" cy="9.5" r="3.6"/>
+                                <path d="M10.1 12.1 20 22M16.6 18.6v-3.4M13.4 15.4v-2.8"/>
+                            </svg>
+                        </span>
+                        <span class="guide-owned-item">
+                            <strong>Propriété totale</strong>
+                            <small>Vos clés ne quittent jamais l&#039;élément sécurisé : vous seul les contrôlez.</small>
+                        </span>
+                    </li>
+                    <li>
+                        <span class="guide-owned-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2.6l7.4 2.7v6c0 4.5-3 8.6-7.4 10.1-4.4-1.5-7.4-5.6-7.4-10.1v-6z"/>
+                                <path d="M8.9 12.1l2.6 2.6 4.4-5"/>
+                            </svg>
+                        </span>
+                        <span class="guide-owned-item">
+                            <strong>Échangez en sécurité</strong>
+                            <small>Validez chaque transaction sur l&#039;écran de l&#039;appareil.</small>
+                        </span>
+                    </li>
+                    <li>
+                        <span class="guide-owned-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2.6" y="6.2" width="18.8" height="11.6" rx="2.6"/>
+                                <path d="M2.6 10.6h18.8M6.4 14.4h3.4"/>
+                            </svg>
+                        </span>
+                        <span class="guide-owned-item">
+                            <strong>Gérez toutes vos cryptos</strong>
+                            <small>Portefeuille, achat, swap, stake et earn en toute sécurité dans Ledger Live.</small>
+                        </span>
+                    </li>
+                </ul>
+                <a class="guide-owned-cta" href="/fr/connection-guide?model=nano-s-plus&amp;step=backup">Vérifier et continuer</a>
+                <a class="guide-owned-back" href="/fr/connection-guide?model=nano-s-plus&amp;step=pair"><span aria-hidden="true">←</span> Changer de modèle</a>
+            </div>
+        </section>
+        <script src="/assets/guide-confirm.js" defer></script>
+    </main>
+        </div>
+</body>
+</html>

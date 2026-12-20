@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Ledger 保险：钱包 100% 抵御欺诈与骗局 | Ledger",
+    "heading": "激活 Ledger 保险，欺诈或骗局发生时拿回钱包价值的 100%",
+    "description": "几分钟激活 Ledger 保险：用 USB-C 连接设备、确认助记词，欺诈或骗局发生时钱包价值的 100% 返还给你。"
+  },
+  "company": {
+    "title": "关于 Ledger：硬件钱包创新者 | Ledger",
+    "heading": "引领我们开创的 行业",
+    "description": "我们是一群才华横溢、志同道合的伙伴，目标是让加密资产对所有人都更易用、更安全。"
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "什么是硬件钱包？安全保护加密资产的简明指南 | Ledger",
+    "heading": "什么是硬件钱包？",
+    "description": "想了解硬件钱包？了解它们的工作原理，为什么比交易所更安全，以及 Ledger 如何让加密资产安全变得简单易用——即使新手也能轻松上手。"
+  },
+  "why-ledger-is-secure": {
+    "title": "Ledger 为何安全：硬件钱包安全 | Ledger",
+    "heading": "用 Ledger 真正掌控您的数据",
+    "description": "Ledger 打造安全的加密资产生态——不收集个人数据，助记词离线生成和保存，支持完整的加密资产自托管"
+  },
+  "press-and-media": {
+    "title": "新闻与媒体、品牌手册和 Ledger Academy | Ledger",
+    "heading": "媒体与新闻",
+    "description": "探索 Ledger 新闻与媒体资源，访问我们的品牌手册，并了解 Ledger Academy 教育项目。"
+  },
+  "security": {
+    "title": "Ledger 安全：我们如何保护您的加密资产密钥 | Ledger",
+    "heading": "安全门户",
+    "description": "Ledger 打造安全的加密资产生态——不收集个人数据，助记词离线生成和保存，支持完整的加密资产自托管"
+  },
+  "accessibility": {
+    "title": "无障碍声明 | Ledger",
+    "heading": "无障碍声明",
+    "description": "了解 Ledger 在网页无障碍、WCAG 标准对齐及持续改进方面的承诺，确保 ledger.com 对所有用户可用。"
+  },
+  "terms-of-use": {
+    "title": "使用条款 | Ledger",
+    "heading": "使用条款",
+    "description": "了解 Ledger 如何处理您的数据、我们的法律要求，以及使用 Ledger.io 的所有详细信息。"
+  },
+  "faqs": {
+    "title": "Ledger 常见问题解答 | Ledger",
+    "heading": "常见问题解答",
+    "description": "查找、搜索并解答 Ledger 硬件钱包及其购买的基础问题。"
+  },
+  "affiliate": {
+    "title": "成为 Ledger 联盟成员赚取高达 15% 的佣金 | 立即加入 | Ledger",
+    "heading": "加入我们的加密资产联盟计划",
+    "description": "加入 Ledger 联盟计划，成功推荐最高可获 15% 佣金。向您的受众宣传 Ledger、比特币及加密资产安全，收获奖励。享受定期结算、30 天 Cookie 有效期和专属支持。"
+  }
+}

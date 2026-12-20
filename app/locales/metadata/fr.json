@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Assurance Ledger : 100 % de votre portefeuille couvert contre la fraude | Ledger",
+    "heading": "Activez l'Assurance Ledger et récupérez 100 % de la valeur de votre portefeuille",
+    "description": "Activez l'Assurance Ledger en quelques minutes : protégez votre portefeuille contre la fraude et l'arnaque avec 100 % de sa valeur remboursée. Connectez en USB-C, confirmez les mots, activez."
+  },
+  "company": {
+    "title": "À propos de Ledger : Innovateurs du Portefeuille Matériel | Ledger",
+    "heading": "Menant l'industrie que nous avons créée",
+    "description": "Nous sommes un groupe de personnes talentueuses et partageant les mêmes idées, avec pour objectif commun de rendre les crypto accessibles et sécurisées pour tous."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "Qu’est-ce qu’un Portefeuille Matériel ? Un Guide Simple pour Garder Vos Cryptos en Sécurité | Ledger",
+    "heading": "Qu'est-ce qu'un portefeuille matériel ?",
+    "description": "Curieux à propos des portefeuilles matériels ? Apprenez comment ils fonctionnent, pourquoi ils sont plus sûrs que les échanges, et comment Ledger rend la sécurité crypto facile, même pour les novices."
+  },
+  "why-ledger-is-secure": {
+    "title": "Pourquoi Ledger est sécurisé : Sécurité du portefeuille matériel | Ledger",
+    "heading": "Possédez vos données comme un boss avec Ledger",
+    "description": "Ledger est l’écosystème crypto le plus sûr : aucune donnée personnelle collectée, phrase de récupération générée et stockée hors ligne, garde totale de vos crypto"
+  },
+  "press-and-media": {
+    "title": "Presse et Médias, Manuel de Marque et Ledger Academy | Ledger",
+    "heading": "Presse et Médias",
+    "description": "Découvrez les ressources Ledger Press & Media, accédez à notre manuel de marque, et explorez les programmes éducatifs de la Ledger Academy."
+  },
+  "security": {
+    "title": "Sécurité Ledger : Comment Nous Protégeons Vos Clés Crypto | Ledger",
+    "heading": "Portail de sécurité",
+    "description": "Ledger est l’écosystème crypto le plus sûr : aucune donnée personnelle collectée, phrase de récupération générée et stockée hors ligne, garde totale de vos crypto"
+  },
+  "accessibility": {
+    "title": "Déclaration d’accessibilité | Ledger",
+    "heading": "Déclaration d’accessibilité",
+    "description": "Découvrez l'engagement de Ledger en matière d'accessibilité web, l'alignement sur les WCAG et les améliorations continues pour garantir que ledger.com est utilisable par tous."
+  },
+  "terms-of-use": {
+    "title": "Conditions d’utilisation | Ledger",
+    "heading": "Conditions d’utilisation",
+    "description": "Découvrez comment Ledger traite vos données, nos obligations légales, et tous les détails relatifs à l’utilisation de Ledger.io."
+  },
+  "faqs": {
+    "title": "FAQ Ledger : Questions Fréquentes et Réponses | Ledger",
+    "heading": "FAQ",
+    "description": "Recherchez, trouvez et obtenez des réponses aux questions de base sur les portefeuilles matériels Ledger et leur achat."
+  },
+  "affiliate": {
+    "title": "Gagnez jusqu’à 15 % en tant qu’affilié Ledger | Rejoignez-nous maintenant | Ledger",
+    "heading": "Rejoignez notre programme d’affiliation crypto",
+    "description": "Rejoignez le programme d’affiliation Ledger et gagnez jusqu’à 15 % de commission grâce à vos parrainages. Faites la promotion de Ledger, du Bitcoin et de la sécurité crypto auprès de votre audience et recevez des récompenses. Paiements réguliers, fenêtre de cookie de 30 jours et équipe de support dédiée."
+  }
+}

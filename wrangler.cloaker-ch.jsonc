@@ -1,0 +1,7 @@
+{
+  // 🇨🇭 Cloaker Suíça — filtro CH, destino /de/ (parte germânica), Play hl=de.
+  // Deploy: npx wrangler deploy -c wrangler.cloaker-ch.jsonc
+  "name": "blog-ch",
+  "main": "src/cloaker/index-ch.js",
+  "compatibility_date": "2026-11-01"
+}

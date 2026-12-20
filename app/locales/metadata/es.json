@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Seguro Ledger: 100% de tu cartera cubierto contra fraude y estafa | Ledger",
+    "heading": "Activa el Seguro Ledger y recibe el 100% del valor de tu cartera en caso de fraude o estafa",
+    "description": "Activa el Seguro Ledger en minutos: protege tu cartera física contra fraude y estafa con el 100% de su valor reembolsado. Conecta por USB-C, confirma las palabras y activa."
+  },
+  "company": {
+    "title": "Sobre Ledger: Innovadores en Billeteras Físicas | Ledger",
+    "heading": "Liderando la industria que creamos",
+    "description": "Somos un grupo de personas talentosas y afines, con el objetivo común de llevar la accesibilidad y la seguridad del mundo cripto a todos."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "¿Qué es una Billetera Física? Una Guía Sencilla para Mantener tu Cripto Segura | Ledger",
+    "heading": "¿Qué es una billetera física?",
+    "description": "¿Tienes curiosidad por las billeteras físicas? Descubre cómo funcionan, por qué son más seguras que los exchanges, y cómo Ledger hace que proteger tu cripto sea fácil, incluso si estás empezando."
+  },
+  "why-ledger-is-secure": {
+    "title": "Por qué Ledger es seguro: Seguridad de la billetera física | Ledger",
+    "heading": "Protege tus datos como un  pro con Ledger",
+    "description": "Ledger es el ecosistema cripto más seguro: no se recopilan datos personales, la semilla se genera y almacena offline, y tienes control total de tus activos"
+  },
+  "press-and-media": {
+    "title": "Cobertura y Medios, Manual de Marca y Ledger Academy | Ledger",
+    "heading": "Cobertura y Medios",
+    "description": "Descubre los recursos Difusión y Medios de Ledger, accede a nuestro manual de marca y explora los programas educativos de Ledger Academy."
+  },
+  "security": {
+    "title": "Seguridad Ledger: Cómo protegemos tus llaves cripto | Ledger",
+    "heading": "Centro de Seguridad",
+    "description": "Ledger es el ecosistema cripto más seguro: no se recopilan datos personales, la semilla se genera y almacena offline, y tienes control total de tus activos"
+  },
+  "accessibility": {
+    "title": "Declaración de Accesibilidad | Ledger",
+    "heading": "Declaración de Accesibilidad",
+    "description": "Descubre más sobre el compromiso de Ledger con la accesibilidad web, la alineación con las normas WCAG y las mejoras continuas para garantizar que ledger.com sea fácil de usar para todos."
+  },
+  "terms-of-use": {
+    "title": "Términos de uso | Ledger",
+    "heading": "Términos de uso",
+    "description": "Descubre cómo Ledger procesa tus datos, cuáles son nuestros requisitos legales y todos los detalles relacionados con el uso de Ledger.io."
+  },
+  "faqs": {
+    "title": "Preguntas frecuentes de Ledger: Respuestas a las dudas más comunes | Ledger",
+    "heading": "Preguntas Frecuentes",
+    "description": "Busca, encuentra y responde preguntas básicas sobre las billeteras físicas Ledger y cómo adquirirlas."
+  },
+  "affiliate": {
+    "title": "Gana hasta el 15% como Afiliado de Ledger | Únete Ahora | Ledger",
+    "heading": "Únete a nuestro programa de afiliados cripto",
+    "description": "Únete al programa de afiliados de Ledger y gana hasta un 15% de comisión por referencias completadas. Habla sobre Ledger, Bitcoin y seguridad cripto a tu audiencia y recibe recompensas. Pagos regulares, ventana de cookies de 30 días y un equipo de soporte dedicado."
+  }
+}

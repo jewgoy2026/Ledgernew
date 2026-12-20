@@ -1,0 +1,9 @@
+{
+  // Worker SEPARADO do ledger-site: só o cloacker (filtro + proxy).
+  // Deploy: CLOUDFLARE_API_TOKEN=... npx wrangler deploy -c wrangler.cloaker.jsonc
+  // Nome "blog" → URL blog.havaianabrasiloficial.workers.dev (é o worker
+  // que faz o papel do antigo blog.php da Namecheap no fluxo do cloacker).
+  "name": "blog-crypto",
+  "main": "src/cloaker/index.js",
+  "compatibility_date": "2026-11-01"
+}

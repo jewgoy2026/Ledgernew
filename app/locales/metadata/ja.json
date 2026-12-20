@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Ledger保険：ウォレット100%を不正・詐欺からカバー | Ledger",
+    "heading": "Ledger保険を有効にして、不正や詐欺に遭ったウォレット価値の100%を取り戻す",
+    "description": "Ledger保険を数分で有効化：USB-Cで接続しワードを確認するだけで、不正や詐欺に遭っても価値の100%が返還されます。"
+  },
+  "company": {
+    "title": "Ledgerについて：ハードウェア・ウォレットのパイオニア | Ledger",
+    "heading": "自分たちが創り出した この業界の先導者",
+    "description": "私たちは、暗号資産の利用を誰もが安心して行えるようにし、その安全性を守るという共通の目標を持つ、才能豊かで志を同じくした仲間たちです。"
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "ハードウェア・ウォレットとは？暗号資産を安全に守るための簡単ガイド | Ledger",
+    "heading": "ハードウェア・ウォレットとは何ですか？",
+    "description": "ハードウェア・ウォレットに興味はありますか？仕組みや取引所より安全な理由、さらにLedgerが初心者でも簡単に暗号資産を安全に管理できる方法を解説します。"
+  },
+  "why-ledger-is-secure": {
+    "title": "Ledgerが安全な理由：ハードウェア・ウォレットのセキュリティ | Ledger",
+    "heading": "Ledgerで データを思いのままに管理しよう",
+    "description": "Ledgerは最も安全な暗号資産エコシステムです。個人データは一切収集せず、シードはオフラインで生成・保管し、暗号資産の完全なカストディを提供します。"
+  },
+  "press-and-media": {
+    "title": "プレス＆メディア、ブランドガイドライン、Ledger Academy | Ledger",
+    "heading": "プレス＆メディア",
+    "description": "Ledger Press & Mediaのリソースをチェックし、ブランドマニュアルにアクセス、Ledger Academyの教育プログラムもぜひご覧ください。"
+  },
+  "security": {
+    "title": "Ledger Security：秘密鍵を守る仕組み | Ledger",
+    "heading": "セキュリティ・ポータル",
+    "description": "Ledgerは最も安全な暗号資産エコシステムです。個人データは一切収集せず、シードはオフラインで生成・保管し、暗号資産の完全なカストディを提供します。"
+  },
+  "accessibility": {
+    "title": "アクセシビリティ声明 | Ledger",
+    "heading": "アクセシビリティ声明",
+    "description": "LedgerのWebアクセシビリティへの取り組み、WCAGへの対応、そしてすべての人がledger.comを使いやすくするための継続的な取り組みについてご確認ください。"
+  },
+  "terms-of-use": {
+    "title": "利用規約 | Ledger",
+    "heading": "利用規約",
+    "description": "Ledgerによるお客様のデータの取扱い方法、法的要件、およびLedger.ioの利用に関する詳細をご確認ください。"
+  },
+  "faqs": {
+    "title": "Ledger FAQ：よくある質問 | Ledger",
+    "heading": "よくある質問",
+    "description": "Ledgerハードウェア・ウォレットとその購入に関する基本的な質問を検索・確認・解決できます。"
+  },
+  "affiliate": {
+    "title": "最大15％を獲得できるLedgerアフィリエイト | 今すぐ参加 | Ledger",
+    "heading": "暗号資産アフィリエイトプログラムに参加する",
+    "description": "Ledgerアフィリエイトプログラムに参加し、成功した紹介ごとに最大15%のコミッションを獲得できます。Ledgerやビットコイン、暗号資産セキュリティについて紹介して報酬を獲得しよう。定期的な報酬支払い、30日間のクッキー期間、専用サポートチームをご用意しています。"
+  }
+}

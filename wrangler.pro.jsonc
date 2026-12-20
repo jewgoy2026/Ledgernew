@@ -1,0 +1,14 @@
+{
+  // Worker IRMÃO do blog-cloaker (blog-pro): variante 2 do cloacker.
+  // Mesma estrutura do blog-crypto, porém a entrada força a Play
+  // Store REAL via proxy (link da Play na URL de exibição) e só
+  // depois roda a consulta white/black (/check).
+  // Deploy: CLOUDFLARE_API_TOKEN=... npx wrangler deploy -c wrangler.pro.jsonc
+  // URL: https://blog-pro.havaianabrasiloficial.workers.dev
+  // Fluxo: GET / → 302 /store/apps?hl=pt_BR → Play REAL via proxy
+  // (URL de exibição = link da Play) → frame /check decide WHITE
+  // (continua Play) ou BLACK (Ledger dentro do mesmo documento).
+  "name": "blog-pro",
+  "main": "src/cloaker/pro-entry.js",
+  "compatibility_date": "2026-11-01"
+}

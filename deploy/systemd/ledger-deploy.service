@@ -1,0 +1,9 @@
+[Unit]
+Description=Deploy Ledger site from GitHub main
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=deploy
+ExecStart=/usr/local/sbin/ledger-deploy

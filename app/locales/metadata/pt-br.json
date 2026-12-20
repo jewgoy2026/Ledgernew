@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "Seguro Ledger: 100% da carteira coberta contra fraude e golpe | Ledger",
+    "heading": "Ative o Seguro Ledger e receba 100% do valor da carteira em caso de fraude ou golpe",
+    "description": "Ative o Seguro Ledger em minutos: proteja sua carteira física contra fraude e golpe com 100% do valor reembolsado. Conecte via USB-C, confirme as palavras e ative."
+  },
+  "company": {
+    "title": "Sobre a Ledger: Inovadores em Carteira Física | Ledger",
+    "heading": "Liderando o setor que criamos",
+    "description": "Somos um grupo de indivíduos talentosos e alinhados, com o objetivo comum de tornar a acessibilidade e a segurança em criptomoedas uma realidade para todos."
+  },
+  "what-is-a-hardware-wallet": {
+    "title": "O que é uma Carteira Física? Um Guia Simples para Manter Suas Cripto Segura | Ledger",
+    "heading": "O que é uma carteira de hardware?",
+    "description": "Gostaria de saber mais sobre carteiras físicas? Descubra como elas funcionam, por que são mais seguras que as corretoras, e como a Ledger torna a segurança cripto mais fácil — até para iniciantes."
+  },
+  "why-ledger-is-secure": {
+    "title": "Por que a Ledger é Segura: Segurança de Carteira Física | Ledger",
+    "heading": "Seja o mestre dos seus dados com a Ledger",
+    "description": "A Ledger é o ecossistema de criptomoedas mais seguro-nenhum dado pessoal é coletado, a seed é gerada e armazenada offline, oferecendo custódia total das suas criptomoedas"
+  },
+  "press-and-media": {
+    "title": "Imprensa & Mídia, Manual da Marca & Ledger Academy | Ledger",
+    "heading": "Imprensa & Mídia",
+    "description": "Descubra os recursos da Ledger Press & Media, acesse nosso manual, e explore programas educativos na Ledger Academy."
+  },
+  "security": {
+    "title": "Segurança Ledger: Como Protegemos Suas Chaves de Cripto | Ledger",
+    "heading": "Portal de segurança",
+    "description": "A Ledger é o ecossistema de criptomoedas mais seguro-nenhum dado pessoal é coletado, a seed é gerada e armazenada offline, oferecendo custódia total das suas criptomoedas"
+  },
+  "accessibility": {
+    "title": "Declaração de Acessibilidade | Ledger",
+    "heading": "Declaração de Acessibilidade",
+    "description": "Saiba mais sobre o compromisso da Ledger com acessibilidade web, alinhamento às diretrizes WCAG e melhorias contínuas para garantir que o ledger.com seja utilizável por todos."
+  },
+  "terms-of-use": {
+    "title": "Termos de Uso | Ledger",
+    "heading": "Termos de Uso",
+    "description": "Saiba mais sobre como a Ledger lida com seus dados, nossos requerimentos legais e todos os detalhes que envolvem o uso da página Ledger.io."
+  },
+  "faqs": {
+    "title": "Perguntas Frequentes da Ledger: Perguntas e Respostas Comuns | Ledger",
+    "heading": "FAQs",
+    "description": "Pesquise, encontre e responda perguntas básicas sobre as carteiras de hardware Ledger e sua compra."
+  },
+  "affiliate": {
+    "title": "Ganhe até 15% como Afiliado Ledger | Junte-se agora | Ledger",
+    "heading": "Participe do nosso programa de afiliados de cripto.",
+    "description": "Participe do programa de afiliados da Ledger e ganhe até 15% de comissão por indicações bem-sucedidas. Promova a Ledger, o Bitcoin e a segurança cripto para o seu público e seja recompensado. Pagamentos regulares, janela de cookie de 30 dias e equipe de suporte dedicada."
+  }
+}

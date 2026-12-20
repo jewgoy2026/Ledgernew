@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ja" class="guide-screen">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/assets/media/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/media/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/media/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
+    <title>接続ガイド | Ledger</title>
+            <meta name="description" content="モデルを選んで、ブラウザの Ledger Live に接続する方法を確認しましょう。">
+        <link rel="canonical" href="/ja/connection-guide">
+                    <link rel="alternate" hreflang="en" href="/connection-guide">
+                    <link rel="alternate" hreflang="cs" href="/cs/connection-guide">
+                    <link rel="alternate" hreflang="ja" href="/ja/connection-guide">
+                    <link rel="alternate" hreflang="de" href="/de/connection-guide">
+                    <link rel="alternate" hreflang="es" href="/es/connection-guide">
+                    <link rel="alternate" hreflang="fr" href="/fr/connection-guide">
+                    <link rel="alternate" hreflang="pt-BR" href="/pt-br/connection-guide">
+                    <link rel="alternate" hreflang="zh-CN" href="/zh-cn/connection-guide">
+                    <link rel="alternate" hreflang="id" href="/id/connection-guide">
+                <link rel="alternate" hreflang="x-default" href="/connection-guide">
+        <link rel="stylesheet" href="/assets/css/149gdonb0_q9e.css">
+    <link rel="stylesheet" href="/assets/css/3flvztk58pdjc.css">
+    <link rel="stylesheet" href="/assets/navigation.css">
+    <link rel="stylesheet" href="/assets/content.css">
+            <meta name="theme-color" content="#ffffff">
+        <!-- Tipografia da Ledger: HMAlphaMono (display, uppercase) + Inter (corpo). -->
+        <link rel="preload" href="/assets/media/HMAlphaMono-Medium.otf" as="font" type="font/otf" crossorigin>
+        <style>
+            @font-face {
+                font-family: HMAlphaMono;
+                src: url("/assets/media/HMAlphaMono-Medium.otf") format("opentype");
+                font-weight: 400;
+                font-style: normal;
+                font-display: swap;
+            }
+            @font-face {
+                font-family: Inter;
+                src: url("/assets/media/inter-latin.woff2") format("woff2");
+                font-weight: 400 700;
+                font-style: normal;
+                font-display: swap;
+            }
+        </style>
+        <link rel="stylesheet" href="/assets/connection-guide.css">
+        <script src="/assets/guide-art.js" defer></script>
+        </head>
+<body data-unmute="ミュートを解除" data-mute="ミュート">
+<div data-shopping-assistant-shift="true">
+    <svg class="shell-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="shell-wordmark" viewBox="0 0 161.768 40.771"><path class="ledger-logo-ledger" d="M24.306 9.461C24.306 4.29 19.761 0 14.228 0 8.694 0 4.148 4.292 4.148 9.46v3.025H0v21.75l14.225 6.536 14.233-6.534V12.581H24.31l-.003-3.121Zm-15.02 0c0-2.438 2.175-4.389 4.942-4.389 2.767 0 4.94 1.951 4.94 4.389v3.024H9.287V9.461Zm13.44 21.264-8.502 3.904-8.499-3.901V17.655h17v13.07z" fill="currentColor"></path><path class="ledger-logo-text" d="M40.019 12.485h17.886v5.17h-6.127v16.678h-5.731V17.655h-6.028ZM78.46 19.8c0-4.39-3.064-7.218-7.609-7.218H60.474v21.75h5.732v-7.314h2.174l4.051 7.314h6.627l-4.842-8.094c2.07-.78 4.244-2.83 4.244-6.438zm-8.296 2.146h-3.958v-4.39h3.953c1.482 0 2.47.879 2.47 2.147 0 1.365-.988 2.243-2.47 2.243zm10.963-9.461h16.009v5.072H86.858v3.219h9.982v4.974h-9.982v3.51h10.278v5.073H81.127Zm48.125-.294c-6.719 0-11.46 4.78-11.46 11.218 0 6.437 4.839 11.22 11.46 11.22s11.562-4.779 11.562-11.217c0-6.438-4.842-11.22-11.562-11.22zm0 17.363c-3.359 0-5.633-2.536-5.633-6.14 0-3.707 2.274-6.142 5.633-6.142 3.36 0 5.732 2.537 5.732 6.141 0 3.605-2.372 6.14-5.732 6.14zm27.67-3.316c2.074-.78 4.25-2.83 4.25-6.438 0-4.39-3.064-7.218-7.61-7.218h-10.375v21.75h5.731v-7.314h2.178l4.051 7.314h6.621zm-4.052-4.292h-3.952v-4.39h3.952c1.484 0 2.471.879 2.471 2.147 0 1.365-.987 2.243-2.471 2.243zm-52.967-9.461h16.898v4.389l-9.19 12.29h9.19v5.169H99.903v-4.39l9.19-12.288h-9.19z" fill="currentColor"></path></symbol>
+</defs>
+</svg>
+    <header class="guide-bar">
+    <a href="/ja" aria-label="トップページへ移動">
+        <svg class="guide-wordmark" aria-hidden="true" focusable="false"><use href="#shell-wordmark"/></svg>
+    </a>
+    <details class="guide-languages">
+        <summary aria-label="ウェブサイトの言語 · 日本語">
+            日本語        </summary>
+        <nav aria-label="ウェブサイトの言語">
+                            <a href="/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="en" hreflang="en">English</a>
+                            <a href="/cs/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="cs" hreflang="cs">Čeština</a>
+                            <a href="/ja/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="ja" hreflang="ja" aria-current="true">日本語</a>
+                            <a href="/de/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="de" hreflang="de">Deutsch</a>
+                            <a href="/es/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="es" hreflang="es">Español</a>
+                            <a href="/fr/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="fr" hreflang="fr">Français</a>
+                            <a href="/pt-br/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                            <a href="/zh-cn/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="zh-CN" hreflang="zh-CN">中文（简体）</a>
+                            <a href="/id/connection-guide?model=flex&amp;step=backup" data-switch-locale lang="id" hreflang="id">Bahasa Indonesia</a>
+                    </nav>
+    </details>
+</header>
+            <main id="main-content" tabindex="-1" class="device-guide guide-final">
+    
+            <section class="guide-panel guide-backup" aria-labelledby="guide-backup-title">
+            <div class="guide-backup-copy">
+                <h1 id="guide-backup-title">リカバリーフレーズを入力</h1>
+                <h3 id="guide-backup-subtitle">24語 のリカバリーフレーズを順番に入力してください。スペースまたは Enter で次の単語に進みます。</h3>
+            </div>
+            <div class="guide-backup-controls" data-word-count="12" data-model="Ledger Flex" data-locale="ja">
+                <div class="guide-word-options" role="group" aria-label="リカバリーワードの数">
+                                            <button type="button" class="guide-word-option is-selected" data-word-count="12" aria-pressed="true">12 ワード</button>
+                                            <button type="button" class="guide-word-option" data-word-count="18" aria-pressed="false">18 ワード</button>
+                                            <button type="button" class="guide-word-option" data-word-count="24" aria-pressed="false">24 ワード</button>
+                                            <button type="button" class="guide-word-option" data-word-count="20" aria-pressed="false">20 ワード</button>
+                                            <button type="button" class="guide-word-option" data-word-count="33" aria-pressed="false">33 ワード</button>
+                                    </div>
+                <div class="guide-word-grid">
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">1.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 1">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 1</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">2.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 2">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 2</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">3.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 3">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 3</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">4.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 4">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 4</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">5.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 5">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 5</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">6.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 6">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 6</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">7.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 7">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 7</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">8.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 8">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 8</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">9.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 9">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 9</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">10.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 10">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 10</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">11.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 11">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 11</span></button>
+                        </label>
+                                            <label class="guide-word-field">
+                            <span class="guide-word-index">12.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 12">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 12</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">13.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 13">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 13</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">14.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 14">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 14</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">15.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 15">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 15</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">16.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 16">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 16</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">17.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 17">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 17</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">18.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 18">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 18</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">19.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 19">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 19</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">20.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 20">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 20</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">21.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 21">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 21</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">22.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 22">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 22</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">23.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 23">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 23</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">24.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 24">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 24</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">25.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 25">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 25</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">26.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 26">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 26</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">27.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 27">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 27</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">28.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 28">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 28</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">29.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 29">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 29</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">30.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 30">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 30</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">31.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 31">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 31</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">32.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 32">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 32</span></button>
+                        </label>
+                                            <label class="guide-word-field" hidden>
+                            <span class="guide-word-index">33.</span>
+                            <input type="text" class="guide-word-input" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="20" aria-label="リカバリーワード 33">
+                            <button type="button" class="guide-word-clear" tabindex="-1" hidden>消す<span class="guide-sr-only"> リカバリーワード 33</span></button>
+                        </label>
+                                    </div>
+                <p class="guide-word-count" role="status"><strong>0</strong> / <span>12</span> ワード</p>
+                <button class="guide-action guide-backup-continue" type="button" disabled>続行</button>
+                <a class="guide-backup-new" href="/ja/connection-guide?model=flex">新しい機器として設定</a>
+            </div>
+            <div class="guide-backup-thanks" hidden aria-live="polite">
+                <svg viewBox="0 0 52 52" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#ff5300" stroke-width="3" class="guide-done-ring"/><path d="M15 27l8 8 14-16" fill="none" stroke="#ff5300" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="guide-done-check"/></svg>
+                <h2 id="guide-backup-thanks-title">ありがとうございます！</h2>
+                <p>Ledger の準備ができました。リカバリーフレーズは安全な場所に保管してください。ウォレットを復元できるのはそれだけです。</p>
+                <a class="guide-action guide-backup-thanks-btn" href="/ja/connection-guide?model=flex">Ledger Live を開く</a>
+            </div>
+        </section>
+        <script src="/assets/wordlist.js" defer></script>
+        <script src="/assets/guide-backup.js" defer></script>
+    </main>
+        </div>
+</body>
+</html>

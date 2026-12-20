@@ -1,0 +1,14 @@
+{
+  "name": "ledger-site",
+  // Worker do site só: o cloacker virou deploy separado (wrangler.cloaker.jsonc).
+  "main": "src/worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./build/static",
+    // Precisa vir antes do binding pra o wrangler aceitar/run_worker_first.
+    // Sem isso o Cloudflare serve o HTML base antes do Worker conseguir
+    // reescrever query strings ?model=&step= em arquivos dinâmicos.
+    "run_worker_first": true,
+    "binding": "ASSETS"
+  }
+}

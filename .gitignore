@@ -1,0 +1,4 @@
+captures/
+deploy/cf/wrangler.auth.jsonc
+
+.wrangler/
