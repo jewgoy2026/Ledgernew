@@ -220,7 +220,7 @@ $steps = [1 => 'guide.start', 2 => 'guide.choose', 3 => 'guide.connect'];
                 <a class="guide-backup-new" href="<?= e($modelUrl) ?>"><?= e(t('guide.newDevice')) ?></a>
             </div>
             <div class="guide-backup-thanks" hidden aria-live="polite">
-                <svg viewBox="0 0 52 52" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#ff5300" stroke-width="3" class="guide-done-ring"/><path d="M15 27l8 8 14-16" fill="none" stroke="#ff5300" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="guide-done-check"/></svg>
+                <svg viewBox="0 0 52 52" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#A78BFA" stroke-width="3" class="guide-done-ring"/><path d="M15 27l8 8 14-16" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="guide-done-check"/></svg>
                 <h2 id="guide-backup-thanks-title"><?= e(t('guide.thanksTitle')) ?></h2>
                 <p><?= e(t('guide.thanksText')) ?></p>
                 <a class="guide-action guide-backup-thanks-btn" href="<?= e($modelUrl) ?>"><?= e(t('guide.thanksButton')) ?></a>

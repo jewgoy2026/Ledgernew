@@ -10,7 +10,7 @@
       <div class="relative z-above h-full w-full">
         <div class="absolute bottom-8 left-8">
           <div class="rendering-legibility break-words text-[20px] leading-[28px] tracking-[-0.32px] tablet:text-[20px] tablet:leading-[28px] tablet:tracking-[-0.32px] laptop:text-[24px] laptop:leading-[32px] laptop:tracking-[-0.48px] desktop:text-[24px] desktop:leading-[34px] desktop:tracking-[-0.48px] text-global-white-alpha-1000">Jiří Kroulík</div>
-          <div class="rendering-legibility break-words text-[18px] leading-[28px] tracking-[-0.24px] tablet:text-[18px] tablet:leading-[28px] tablet:tracking-[-0.24px] laptop:text-[18px] laptop:leading-[28px] laptop:tracking-[-0.24px] desktop:text-[18px] desktop:leading-[28px] desktop:tracking-[-0.24px] text-light-green-300"><?= e(t('institutional.press-and-media.ledger-spokesperson')) ?></div>
+          <div class="rendering-legibility break-words text-[18px] leading-[28px] tracking-[-0.24px] tablet:text-[18px] tablet:leading-[28px] tablet:tracking-[-0.24px] laptop:text-[18px] laptop:leading-[28px] laptop:tracking-[-0.24px] desktop:text-[18px] desktop:leading-[28px] desktop:tracking-[-0.24px] text-[#FF9A66]"><?= e(t('institutional.press-and-media.ledger-spokesperson')) ?></div>
         </div>
       </div>
     </div>

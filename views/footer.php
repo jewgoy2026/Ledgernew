@@ -50,10 +50,6 @@ $socialLinks = [
         <div class="shell-footer-brand">
             <div class="shell-attribution">
                 <a href="<?= e(siteHref('/pt-br')) ?>" aria-label="<?= e(t('shell.nav.home')) ?>"><svg class="shell-footer-logo" aria-hidden="true"><use href="#shell-wordmark"/></svg></a>
-                <a href="https://www.ledger.com/" aria-label="<?= e(t('shell.footer.group')) ?>">
-                    <span><?= e(t('shell.footer.group')) ?></span>
-                    <svg class="shell-satoshilabs" aria-hidden="true"><use href="#shell-satoshilabs"/></svg>
-                </a>
             </div>
             <div class="shell-subscribe">
                 <a href="<?= e(siteHref('/pt-br/newsletter')) ?>"><strong><?= e(t('shell.footer.newsletter')) ?></strong></a>

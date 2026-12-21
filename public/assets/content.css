@@ -2,7 +2,7 @@ main [hidden] { display: none !important; }
 
 @media (max-width: 30rem) {
   main :is(h1, h2, h3).break-words { overflow-wrap: anywhere; }
-  main h2 .bg-light-green-300.whitespace-nowrap {
+  main h2 .bg-\[\#FF9A66\].whitespace-nowrap {
     display: inline-block;
     max-width: 100%;
     white-space: normal;

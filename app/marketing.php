@@ -26,7 +26,7 @@ function marketingReviewSummary(): string
 /** The translated phrase controls line breaks, underlining and link position. */
 function marketingPhrase(string $key): string
 {
-    $underline = '<svg class="absolute bottom-0 left-0 w-full stroke-light-green-400" fill="none" viewBox="0 0 291 7" xmlns="http://www.w3.org/2000/svg"><path d="M1 6C55.7246 2.59423 216.266 -1.34436 290 2.74256" stroke-linecap="round" stroke-width="1.5"></path></svg>';
+    $underline = '<svg class="absolute bottom-0 left-0 w-full stroke-[#FF6B26]" fill="none" viewBox="0 0 291 7" xmlns="http://www.w3.org/2000/svg"><path d="M1 6C55.7246 2.59423 216.266 -1.34436 290 2.74256" stroke-linecap="round" stroke-width="1.5"></path></svg>';
     return strtr(e(t($key)), [
         '[br]' => '<br>',
         '[line]' => '<div>',

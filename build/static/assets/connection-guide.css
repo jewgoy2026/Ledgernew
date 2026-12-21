@@ -476,3 +476,86 @@
   from { transform: translateX(-50%) translateY(6px); opacity: 0; }
   to { transform: translateX(-50%); opacity: 1; }
 }
+
+/* ================================================================
+   Ledger app prints — confirm + recovery em escuro/roxo.
+   Só .guide-owned e .guide-backup; intro/modelos/pair/connect
+   continuam claros/laranja e o header guia fica claro acima.
+   ================================================================ */
+.guide-owned {
+  background: linear-gradient(135deg, #0F0B26, #2A1459 55%, #5B21B6);
+  border-color: #4C3A8A;
+  color: #fff;
+}
+.guide-owned-art {
+  background: radial-gradient(circle at 70% 18%, #7C3AED33, transparent 55%), radial-gradient(ellipse at 50% 8%, #2A1459, #120E2A 62%);
+  border: 0;
+}
+.guide-owned-photo { filter: drop-shadow(0 16px 24px #00000080); }
+.guide-owned-live {
+  border-color: #ffffff40; background: #ffffff1f; color: #fff;
+  backdrop-filter: blur(6px);
+}
+.guide-owned-live .guide-confirm-dot { background: #A78BFA; box-shadow: 0 0 0 7px #A78BFA33; }
+.guide-owned-copy h2 { color: #fff; }
+.guide-owned-copy > p { color: #C7BFF0; }
+.guide-owned-icon { color: #B794FF; }
+.guide-owned-item strong { color: #fff; }
+.guide-owned-item small { color: #C7BFF0; }
+.guide-owned-cta {
+  border-radius: 999px; background: #fff; color: #2A1459;
+}
+.guide-owned-cta:hover { background: #EDE9FE; }
+.guide-owned-cta:focus-visible { outline-color: #A78BFA; }
+.guide-owned-back { color: #B794FF; }
+.guide-owned-back:hover { color: #A78BFA; }
+
+.guide-final .guide-backup,
+.guide-backup {
+  background: linear-gradient(160deg, #1B1540, #120E2A 70%);
+  border-color: #4C3A8A; color: #fff; color-scheme: dark;
+  box-shadow: 0 20px 60px #00000059;
+}
+.guide-backup h1, .guide-backup h2, .guide-backup h3 { color: #fff; }
+.guide-backup-copy p, .guide-backup-copy h3 { color: #C7BFF0; }
+.guide-backup-note {
+  border-color: #4C3A8A; background: #7C3AED29; color: #DDD6FE !important;
+}
+.guide-backup-note::before { color: #A78BFA; }
+.guide-backup-controls { border-top-color: #4C3A8A; }
+.guide-word-option {
+  border-color: #4C3A8A; color: #C9C2E8; background: transparent;
+}
+.guide-word-option:hover { border-color: #8B5CF6; color: #fff; }
+.guide-word-option.is-selected { border-color: #7C3AED; background: #7C3AED; color: #fff; }
+.guide-word-field {
+  border-color: #4C3A8A; color: #C9C2E8; background: #221B4D;
+}
+.guide-word-field:focus-within { border-color: #8B5CF6; box-shadow: 0 0 0 3px #8B5CF64D; }
+.guide-word-index { color: #C9C2E8; }
+.guide-word-input, .guide-word-input.is-valid { color: #fff; -webkit-text-fill-color: #fff; caret-color: #A78BFA; }
+.guide-word-input::placeholder { color: #9A93C4; }
+.guide-word-input.is-invalid { color: #FF6B6B; -webkit-text-fill-color: #FF6B6B; }
+.guide-word-field:has(.guide-word-input.is-valid) { border-color: #34D399; background: #221B4D; }
+.guide-word-field:has(.guide-word-input.is-invalid) { border-color: #FF6B6B; }
+.guide-word-clear { border-color: #4C3A8A; background: #221B4D; color: #fff; }
+.guide-word-clear:active { background: #7C3AED29; border-color: #8B5CF6; }
+.guide-word-count { color: #C7BFF0; }
+.guide-word-count strong { color: #A78BFA; }
+.guide-backup-continue, .guide-backup-thanks-btn {
+  border-radius: 999px;
+}
+.guide-backup-continue { background: #3B2E6E; color: #A79AD6; }
+.guide-backup-continue:not(:disabled) { background: #7C3AED; color: #fff; }
+.guide-backup-continue:not(:disabled):hover { background: #8B5CF6; }
+.guide-backup-thanks h2 { color: #fff; }
+.guide-backup-thanks p { color: #C7BFF0; }
+.guide-backup-thanks-btn { background: #7C3AED; color: #fff; }
+.guide-backup-thanks-btn:hover { background: #8B5CF6; }
+.guide-backup-thanks-btn:focus-visible, .guide-backup-continue:focus-visible,
+.guide-word-option:focus-visible, .guide-backup-new:focus-visible { outline-color: #A78BFA; }
+.guide-backup-new { border-color: #6D5AA8; color: #fff; border-radius: 999px; }
+.guide-backup-new:hover { border-color: #8B5CF6; color: #fff; background: #7C3AED24; }
+@media (prefers-reduced-motion: reduce) {
+  .guide-owned-live .guide-confirm-dot { animation: none; }
+}

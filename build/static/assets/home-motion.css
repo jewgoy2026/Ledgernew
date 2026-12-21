@@ -27,7 +27,7 @@
   opacity: 1;
 }
 [data-take-control-stage="active"] a:is(:hover,:focus-visible) {
-  background: var(--color-light-green-300);
+  background: #FF5300;
   box-shadow: 0 4px 250px rgb(155 255 152 / .81);
 }
 @media (prefers-reduced-motion: reduce) {
