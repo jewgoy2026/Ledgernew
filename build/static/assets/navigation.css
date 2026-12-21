@@ -17,8 +17,8 @@
 .shell-brand-group, .shell-tools { pointer-events: auto; display: flex; align-items: center; height: 56px; border-radius: 16px; background: #fff; outline: 1px solid #9298a006; box-shadow: var(--shadow-surface-fixed); }
 .shell-brand-group { gap: 20px; padding-inline: 20px 16px; }
 .shell-logo { display: block; color: #1d1f23; }
-.shell-logo .shell-mark { width: 20px; height: 36px; }
-.shell-logo .shell-wordmark { display: none; width: 119px; height: 30px; }
+.shell-logo .shell-mark { width: 42px; height: 36px; }
+.shell-logo .shell-wordmark { display: none; width: 96px; height: 32px; }
 .shell-mobile-button svg { width: 32px; height: 32px; }
 .shell-menu { display: none; }
 .shell-mobile-button, .shell-cart, .shell-menu, .shell-drop { color: #5a606a; }
@@ -100,7 +100,7 @@
 .shell-footer-grid { display: flex; flex-direction: column; }
 .shell-attribution { margin-bottom: 48px; }
 .shell-attribution > a { display: block; width: fit-content; }
-.shell-footer-logo { width: 160px; height: 48px; }
+.shell-footer-logo { width: 160px; height: 53px; }
 .shell-attribution > a:nth-child(2) { margin-top: 16px; font-size: 14px; }
 .shell-satoshilabs { width: 192px; height: 45px; margin-top: 12px; }
 .shell-subscribe { order: 3; padding-top: 48px; }

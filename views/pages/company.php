@@ -66,7 +66,7 @@
                 <div class="embla__container flex gap-x-2 p-px tablet:gap-x-5" style="transform: translate3d(0px, 0px, 0px);">
                   <div class="embla__slide relative flex-[0_0_90%] tablet:flex-[0_0_40%] laptop:flex-[0_0_30%] desktop:flex-[0_0_20%] flex w-64 flex-col gap-4 p-0.5 tablet:w-77">
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
-                      <svg aria-label="Ledger" height="30" role="img" style="width:119px;height:30px;color:#0a0a0a" viewBox="0 0 161.768 40.771" width="119" xmlns="http://www.w3.org/2000/svg"><use href="#shell-wordmark"></use></svg>
+                      <svg aria-label="Ledger" height="40" role="img" style="width:119px;height:40px;color:#0a0a0a" viewBox="0 0 383 128" width="119" xmlns="http://www.w3.org/2000/svg"><use href="#shell-wordmark"></use></svg>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
                         <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2013</div>
                       </div>

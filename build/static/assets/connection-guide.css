@@ -48,7 +48,7 @@
   gap: 16px; border-bottom: 1px solid var(--guide-border);
 }
 .guide-bar > a { display: inline-flex; align-items: center; gap: 12px; color: var(--guide-ink); font-size: 1.07rem; font-weight: 600; }
-.guide-wordmark { display: block; width: 112px; height: 29px; }
+.guide-wordmark { display: block; width: 96px; height: 32px; }
 .guide-bar a:hover, .guide-bar summary:hover { color: var(--guide-accent); }
 .guide-bar :focus-visible { outline: 2px solid var(--guide-accent); outline-offset: 4px; }
 .guide-languages { position: relative; font-size: .94rem; }
