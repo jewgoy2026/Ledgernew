@@ -22,7 +22,7 @@ function staticPath(url) {
 
   // Home do locale EN ("/" ou "/en").
   if (parts.length === 0 || (parts.length === 1 && parts[0] === 'en')) {
-    return 'index.html';
+    return 'en/index.html';
   }
   // Home dos demais locales ("/pt-br", "/es"...).
   if (parts.length === 1 && LOCALES.includes(parts[0])) {

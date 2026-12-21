@@ -78,25 +78,25 @@
                   </div>
                   <div class="embla__slide relative flex-[0_0_90%] tablet:flex-[0_0_40%] laptop:flex-[0_0_30%] desktop:flex-[0_0_20%] flex w-64 flex-col gap-4 p-0.5 tablet:w-77">
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
-                      <img alt="Model One" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/Model_One.335yl9fymt93i.png" style="color:transparent" width="98"/>
+                      <img alt="Ledger Nano S" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-nano-s.png" style="color:transparent" width="151"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
                         <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2014</div>
                       </div>
                     </div>
                     <div class="px-4">
-                      <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-900 mb-1">Model One</div>
+                      <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-900 mb-1">Ledger Nano S</div>
                       <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-600"><?= e(t('marketing.the_worlds_first_hardware_wallet_for_an_unrivaled_level_of')) ?></div>
                     </div>
                   </div>
                   <div class="embla__slide relative flex-[0_0_90%] tablet:flex-[0_0_40%] laptop:flex-[0_0_30%] desktop:flex-[0_0_20%] flex w-64 flex-col gap-4 p-0.5 tablet:w-77">
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
-                      <img alt="Model T" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-model-t.png" style="color:transparent" width="100"/>
+                      <img alt="Ledger Nano X" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-nano-x.png" style="color:transparent" width="168"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2014</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2020</div>
                       </div>
                     </div>
                     <div class="px-4">
-                      <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-900 mb-1">Model T</div>
+                      <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-900 mb-1">Ledger Nano X</div>
                       <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] text-light-cool-grey-600"><?= e(t('marketing.the_next_generation_ledger_fueled_by_innovative_development_is_released')) ?></div>
                     </div>
                   </div>
@@ -104,7 +104,7 @@
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
                       <img alt="Ledger Nano S" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-nano-s.png" style="color:transparent" width="151"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2016</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2014</div>
                       </div>
                     </div>
                     <div class="px-4">
@@ -140,7 +140,7 @@
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
                       <img alt="Ledger Nano X" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-nano-x.png" style="color:transparent" width="168"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2019</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2020</div>
                       </div>
                     </div>
                     <div class="px-4">
@@ -152,7 +152,7 @@
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
                       <img alt="Ledger Stax" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-stax.png" style="color:transparent" width="168"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2021</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2023</div>
                       </div>
                     </div>
                     <div class="px-4">
@@ -164,7 +164,7 @@
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
                       <img alt="Ledger Nano S Plus" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-nano-s-plus.png" style="color:transparent" width="168"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2022</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2024</div>
                       </div>
                     </div>
                     <div class="px-4">
@@ -176,7 +176,7 @@
                     <div class="bg-global-white-alpha-1000 outline-1 outline-light-cool-grey-alpha-25 relative flex h-64 items-center justify-center overflow-hidden rounded-24 p-4">
                       <img alt="Ledger Flex" decoding="async" height="160" loading="lazy" role="img" src="/assets/media/ledger-flex.png" style="color:transparent" width="168"/>
                       <div class="absolute bottom-4 left-4 flex space-x-1">
-                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2023</div>
+                        <div class="rendering-legibility break-words tablet:text-[16px] tablet:leading-[24px] tablet:tracking-[-0.16px] laptop:text-[16px] laptop:leading-[24px] laptop:tracking-[-0.16px] desktop:text-[16px] desktop:leading-[24px] desktop:tracking-[-0.16px] flex items-center justify-center rounded-32 bg-light-cool-grey-50 px-2.5 py-1 text-light-cool-grey-600">2024</div>
                       </div>
                     </div>
                     <div class="px-4">
