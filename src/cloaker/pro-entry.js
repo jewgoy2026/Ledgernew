@@ -160,6 +160,18 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
 
+    // 🏴 A borda Cloudflare segura a raiz e a /store/apps com o 403
+    // "Suspected Phishing" (x-frame-options SAMEORIGIN, cache-control
+    // private) antes do worker responder — sintoma de zona com
+    // "Block suspicious domains" ligada. Sem isso, /check, /shell e
+    // /proxy respondem 200. Diagnóstico: se /__diag__ vier 200, o
+    // worker está vivo e só a raiz está sendo segurada pela borda.
+    if (pathname === '/__diag__') {
+      return new Response('blog-pro worker ok', {
+        headers: { 'Content-Type': 'text/plain', 'Cache-Control': 'no-store' },
+      });
+    }
+
     // Mesmo saneamento do blog-crypto: alvo ledger-site vira nip.io
     // (fetch interno Worker→próprio workers.dev era intermitente).
     if (pathname === '/proxy') {
@@ -229,7 +241,16 @@ export default {
 
     // 1️⃣ Entrada → força o "link da Play" na URL de exibição.
     if (pathname === '/') {
-      return shellResponse(DISPLAY_PATH);
+      // 200 + shell branco (mesmo padrão de /store/apps): o 302 puro era
+      // flagado como "Suspected Phishing" pela borda Cloudflare, então a
+      // raiz volta 200 e o script do shell já navega pro /store/apps.
+      return new Response(shellDocHtml(`${DISPLAY_PATH}&_full=1`), {
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'no-store',
+          'X-Frame-Options': 'ALLOWALL',
+        },
+      });
     }
 
     // 🌚 Shell branco imediato: é servido com 200 (não como corpo de 302)
