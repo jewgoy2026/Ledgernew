@@ -1,0 +1,7 @@
+{
+  // 🇦🇪 Cloaker EAU / Dubai — filtro AE, destino /ar/ (Ledger), Play hl=ar.
+  // Deploy: npx wrangler deploy -c wrangler.cloaker-ae.jsonc
+  "name": "blog-ae-ledger",
+  "main": "src/cloaker/index-ae.js",
+  "compatibility_date": "2026-11-01"
+}

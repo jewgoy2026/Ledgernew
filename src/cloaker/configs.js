@@ -47,6 +47,14 @@ export const CLOAKER_PROFILES = {
     playUrl: 'https://play.google.com/store/apps?hl=en',
     playPath: '/store/apps?hl=en',
   },
+  ae: {
+    // EAU / Dubai: Ledger tem /ar/ (200) — destino /ar/, Play hl=ar.
+    filter: { siteBase: SITE_BASE, countryCode: 'AE', pathPrefix: 'ar' },
+    proxy: { acceptLanguage: 'ar-AE,ar;q=0.9,en;q=0.8' },
+    lang: 'ar-AE',
+    playUrl: 'https://play.google.com/store/apps?hl=ar',
+    playPath: '/store/apps?hl=ar',
+  },
 };
 
 // ================================================================
